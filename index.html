@@ -677,14 +677,14 @@
             color: #fcd34d;
         }
 
-        /* ================= TABELA + TECLADO PRÓPRIO NO MOBILE ================= */
+        /* ================= TABELA + BARRA COMPACTA DE 3 OPÇÕES NO MOBILE ================= */
         .mobile-pronoun-pad {
             display: none;
             background: rgba(9, 11, 22, 0.88);
             border: 1px solid rgba(139, 92, 246, 0.35);
-            border-radius: 16px;
-            padding: 10px;
-            margin: 8px 0;
+            border-radius: 14px;
+            padding: 8px 10px;
+            margin: 6px 0 8px 0;
         }
         .mobile-pronoun-pad.active { display: block; }
         .pad-header {
@@ -692,42 +692,42 @@
             align-items: center;
             justify-content: space-between;
             gap: 8px;
-            margin-bottom: 8px;
-            font-size: 11.5px;
+            margin-bottom: 6px;
+            font-size: 11px;
             color: #cbd5e1;
             font-weight: 600;
         }
         .pad-native-btn {
-            padding: 4px 10px;
-            border-radius: 8px;
+            padding: 3px 9px;
+            border-radius: 7px;
             border: 1px solid rgba(255, 255, 255, 0.16);
             background: rgba(255, 255, 255, 0.08);
             color: #fff;
-            font-size: 11px;
+            font-size: 10.5px;
             font-weight: 700;
             cursor: pointer;
         }
         .quick-chips-bar {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
             gap: 6px;
         }
         .quick-chip-btn {
-            padding: 6px 11px;
+            padding: 7px 8px;
             min-height: 36px;
             border-radius: 10px;
-            border: 1px solid rgba(139, 92, 246, 0.38);
-            background: rgba(139, 92, 246, 0.16);
+            border: 1px solid rgba(139, 92, 246, 0.42);
+            background: rgba(139, 92, 246, 0.18);
             color: #f3e8ff;
-            font-size: 12.5px;
+            font-size: 13px;
             font-weight: 700;
             cursor: pointer;
+            text-align: center;
         }
-        .quick-chip-btn:active { transform: scale(0.95); background: rgba(139, 92, 246, 0.34); }
+        .quick-chip-btn:active { transform: scale(0.96); background: rgba(139, 92, 246, 0.38); }
 
         .table-container {
-            max-height: 340px;
+            max-height: 360px;
             overflow-y: auto;
             border-radius: 16px;
             background: rgba(9, 11, 22, 0.65);
@@ -755,7 +755,7 @@
             border-bottom: 1px solid rgba(255, 255, 255, 0.04);
             vertical-align: middle;
         }
-        .ant-table tr.selected-row td { background: rgba(139, 92, 246, 0.08); }
+        .ant-table tr.selected-row td { background: rgba(139, 92, 246, 0.10); }
         .ant-table tr:hover td { background: rgba(255, 255, 255, 0.02); }
         .ant-table tr:last-child td { border-bottom: none; }
         .ant-table .word-cell { font-weight: 600; color: #f1f5f9; line-height: 1.35; }
@@ -1084,7 +1084,7 @@
             .target-arena { min-height: 124px; padding: 10px; gap: 8px; }
             .target-alvo { padding: 10px 16px; min-height: 42px; font-size: 14.5px; }
 
-            .table-container { max-height: 230px; }
+            .table-container { max-height: 310px; }
             .ant-table th:nth-child(4), .ant-table td:nth-child(4) { display: none; }
             .ant-table .cell-input { min-width: 86px; font-size: 13px; }
             .game-btn { padding: 9px 14px; min-height: 40px; font-size: 12px; }
@@ -1110,7 +1110,7 @@
                 </div>
             </div>
 
-            <!-- Barra mínima no celular: concentração 100% no jogo -->
+            <!-- Barra mínima no celular: concentração no jogo -->
             <div class="mobile-quick-bar">
                 <div class="active-badge" title="Questões ativas">
                     🎯 <span id="mobileCountDisplay">0</span>
@@ -1137,8 +1137,8 @@
                 </select>
 
                 <select id="paceFilter" class="filter-select" title="Tempo de avanço após acerto">
+                    <option value="reading" selected>📖 Ritmo: Leitura (4.5s)</option>
                     <option value="normal">⏱️ Ritmo: Normal (2.6s)</option>
-                    <option value="reading">📖 Ritmo: Leitura (4.5s)</option>
                     <option value="fast">⚡ Ritmo: Rápido (1.6s)</option>
                 </select>
 
@@ -1256,26 +1256,13 @@
                         <span>📄 <span id="tablePageInfo">—</span></span>
                     </div>
 
-                    <!-- Teclado próprio sem teclado nativo no celular -->
+                    <!-- Barra compacta de 3 opções aleatórias (1 correta + 2 distratores) no celular -->
                     <div class="mobile-pronoun-pad" id="mobilePronounPad">
                         <div class="pad-header">
-                            <span id="padTargetLabel">Toque numa linha e escolha:</span>
+                            <span id="padTargetLabel">Questão #1:</span>
                             <button type="button" class="pad-native-btn" id="toggleNativeKeyboardBtn" onclick="toggleNativeKeyboardInTable()">⌨️ Teclado</button>
                         </div>
-                        <div class="quick-chips-bar">
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('who')">who</button>
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('whom')">whom</button>
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('which')">which</button>
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('that')">that</button>
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('whose')">whose</button>
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('where')">where</button>
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('when')">when</button>
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('why')">why</button>
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('what')">what</button>
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('whoever')">whoever</button>
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('whatever')">whatever</button>
-                            <button type="button" class="quick-chip-btn" onclick="fillFocusedTableWith('-')">∅ (-)</button>
-                        </div>
+                        <div class="quick-chips-bar" id="tableQuickChips"></div>
                     </div>
 
                     <div class="table-container" id="tableContainer">
@@ -1394,7 +1381,7 @@
         </section>
     </main>
 
-    <!-- MODAL DE OPÇÕES PARA CELULAR (MANTÉM O JOGO LIMPO NA TELA) -->
+    <!-- MODAL DE OPÇÕES PARA CELULAR -->
     <div class="modal-backdrop" id="mobileOptionsModal" onclick="if(event.target===this) closeMobileOptionsModal()">
         <div class="modal-card" style="border-top-color:#38bdf8;">
             <button type="button" class="modal-close" onclick="closeMobileOptionsModal()">✕</button>
@@ -1529,7 +1516,7 @@
     document.addEventListener('keydown', () => ensureAudioContext(), { once: true });
 
     // ============================================================
-    // 💾 STORAGE SEGURO E RITMO DE LEITURA ESTENDIDO
+    // 💾 STORAGE SEGURO E RITMO PADRÃO MAIS LENTO (LEITURA 4.5s)
     // ============================================================
     const STORAGE_KEYS = {
         progress: 'relPronounsProgressV1',
@@ -1542,14 +1529,14 @@
     };
 
     const PACE_MS = {
-        fast: 1600,
+        reading: 4500,
         normal: 2600,
-        reading: 4500
+        fast: 1600
     };
-    let currentPace = 'normal';
+    let currentPace = 'reading';
 
     function getSuccessDelayMs() {
-        return PACE_MS[currentPace] || PACE_MS.normal;
+        return PACE_MS[currentPace] || PACE_MS.reading;
     }
 
     function safeStorageGet(k) {
@@ -1598,7 +1585,7 @@
     }
 
     // ============================================================
-    // 📱 MODAL DE OPÇÕES NO CELULAR (MONTAGEM DINÂMICA SEM DUPLICAR)
+    // 📱 MODAL DE OPÇÕES NO CELULAR
     // ============================================================
     function isMobileViewport() {
         return window.innerWidth <= 768;
@@ -2155,7 +2142,7 @@
     const pageSelector = document.getElementById('pageSelector');
 
     paceFilter.addEventListener('change', () => {
-        currentPace = PACE_MS[paceFilter.value] ? paceFilter.value : 'normal';
+        currentPace = PACE_MS[paceFilter.value] ? paceFilter.value : 'reading';
         safeStorageSet(STORAGE_KEYS.pace, currentPace);
     });
 
@@ -2557,16 +2544,61 @@
     }
 
     // ============================================================
-    // 📊 JOGO 2: TABELA (SEM TECLADO NATIVO NO MOBILE POR PADRÃO)
+    // 📊 JOGO 2: TABELA (3 OPÇÕES ALEATÓRIAS NO CELULAR + SEM TECLADO NATIVO)
     // ============================================================
     let tableRows = [], tableDone = 0, selectedTableIndex = 0, allowNativeTableKeyboard = false;
+    const ALL_PRONOUN_POOL = ['who', 'whom', 'which', 'that', 'whose', 'where', 'when', 'why', 'what', 'whoever', 'whatever', '(nenhum)'];
+
+    function buildThreeChipsForRow(rowObj) {
+        if (!rowObj) return [];
+        const correctTok = getPrimaryAnswer(rowObj);
+        const candidates = [];
+
+        // Primeiro aproveita os distratores reais da própria questão
+        if (Array.isArray(rowObj.options)) {
+            rowObj.options.forEach(opt => {
+                if (!isTokenAccepted(rowObj, opt) && !candidates.includes(opt)) {
+                    candidates.push(opt);
+                }
+            });
+        }
+
+        // Completa com outros pronomes caso falte algum distrator
+        const fallbackPool = shuffle(ALL_PRONOUN_POOL.slice());
+        for (const p of fallbackPool) {
+            if (candidates.length >= 2) break;
+            if (!isTokenAccepted(rowObj, p) && !candidates.includes(p)) {
+                candidates.push(p);
+            }
+        }
+
+        return shuffle([correctTok, ...candidates.slice(0, 2)]);
+    }
+
+    function renderMobileTableChipsForRow(rowObj) {
+        const container = document.getElementById('tableQuickChips');
+        if (!container) return;
+        container.innerHTML = '';
+        if (!rowObj || rowObj.done) return;
+
+        const threeOpts = buildThreeChipsForRow(rowObj);
+        threeOpts.forEach(tok => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'quick-chip-btn';
+            btn.textContent = tok === '(nenhum)' ? '∅ (nenhum)' : tok;
+            btn.onclick = () => fillFocusedTableWith(tok === '(nenhum)' ? '-' : tok);
+            container.appendChild(btn);
+        });
+    }
 
     function syncMobileTablePad() {
         const pad = document.getElementById('mobilePronounPad');
         if (!pad) return;
-        pad.classList.toggle('active', isMobileViewport() && tableRows.length > 0);
+        const hasPending = tableRows.some(r => !r.done);
+        pad.classList.toggle('active', isMobileViewport() && hasPending);
         const btn = document.getElementById('toggleNativeKeyboardBtn');
-        if (btn) btn.textContent = allowNativeTableKeyboard ? '🧩 Só Toque' : '⌨️ Teclado';
+        if (btn) btn.textContent = allowNativeTableKeyboard ? '🧩 3 Opções' : '⌨️ Teclado';
     }
 
     function toggleNativeKeyboardInTable() {
@@ -2586,7 +2618,8 @@
         });
         const rowObj = tableRows[idx];
         const lbl = document.getElementById('padTargetLabel');
-        if (lbl && rowObj) lbl.textContent = `Questão #${rowObj.id}:`;
+        if (lbl && rowObj) lbl.textContent = `Questão #${rowObj.id} (escolha 1 de 3):`;
+        renderMobileTableChipsForRow(rowObj);
     }
 
     function getTargetTableInput() {
@@ -2625,6 +2658,7 @@
         const info = currentPages.includes('all') ? 'Todos' : currentPages.sort((a, b) => a - b).map(p => '#' + (parseInt(p) + 1)).join(', ');
         document.getElementById('tablePageInfo').textContent = info;
         renderTable();
+        selectTableRow(0);
         syncMobileTablePad();
     }
 
@@ -2643,7 +2677,9 @@
         tableRows.forEach((rowObj, i) => {
             const tr = document.createElement('tr');
             if (i === selectedTableIndex) tr.classList.add('selected-row');
-            tr.onclick = () => selectTableRow(i);
+            tr.onclick = () => {
+                if (!rowObj.done) selectTableRow(i);
+            };
 
             const numTd = document.createElement('td');
             numTd.textContent = rowObj.id;
@@ -2749,6 +2785,7 @@
         if (tableDone === tableRows.length) {
             document.getElementById('tableResult').textContent = '🎉 PARABÉNS! Tabela concluída!';
             document.getElementById('tableResult').style.color = '#fbbf24';
+            syncMobileTablePad();
             return;
         }
         const nextIdx = tableRows.findIndex((r, idx) => idx > rowObj.rowIndex && !r.done);
@@ -2756,10 +2793,14 @@
         if (fallbackIdx >= 0) {
             selectTableRow(fallbackIdx);
             const nextInp = document.querySelector(`#tableBody .cell-input[data-index="${fallbackIdx}"]`);
+            if (nextInp && isMobileViewport()) {
+                nextInp.closest('tr').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
             if (nextInp && nextInp.inputMode !== 'none' && document.activeElement && document.activeElement.classList.contains('cell-input')) {
                 setTimeout(() => nextInp.focus(), 180);
             }
         }
+        syncMobileTablePad();
     }
 
     function updateTableProgress() {
@@ -2805,6 +2846,7 @@
         });
         tableDone = tableRows.length;
         updateTableProgress();
+        syncMobileTablePad();
         document.getElementById('tableResult').textContent = '💡 Todas as respostas reveladas.';
         document.getElementById('tableResult').style.color = '#60a5fa';
     }
@@ -3152,7 +3194,7 @@
     }
 
     // ============================================================
-    // 🎹 TECLADO GLOBAL (INCLUINDO AVANÇO POR ENTER/ESPAÇO NO FEEDBACK)
+    // 🎹 TECLADO GLOBAL
     // ============================================================
     document.addEventListener('keydown', e => {
         const active = document.querySelector('.game-screen.active');
@@ -3270,6 +3312,9 @@
         if (savedPace && PACE_MS[savedPace]) {
             currentPace = savedPace;
             paceFilter.value = savedPace;
+        } else {
+            currentPace = 'reading';
+            paceFilter.value = 'reading';
         }
 
         currentPages = loadSavedPages();

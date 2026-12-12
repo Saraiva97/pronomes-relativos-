@@ -1,0 +1,4844 @@
+{
+  "meta": {
+    "version": "2.0",
+    "topic": "Relative Pronouns & Adverbs",
+    "total_questions": 200,
+    "questions_per_level": 50,
+    "levels_config": [
+      {
+        "level": 1,
+        "name": "Fundamentos",
+        "description": "Uso direto de who, which, that, when e where em orações restritivas (sem vírgulas)."
+      },
+      {
+        "level": 2,
+        "name": "Posse e Motivo",
+        "description": "Uso de whose (pessoas, animais e coisas), why (após reason) e referências de tempo/lugar."
+      },
+      {
+        "level": 3,
+        "name": "Vírgulas e Preposições",
+        "description": "Orações explicativas entre vírgulas (bloqueio do 'that') e contraste entre preposição antes do pronome vs. no final."
+      },
+      {
+        "level": 4,
+        "name": "Omissão, What e Avançado",
+        "description": "Omissão do pronome objeto, retomada de oração inteira (which) e pronome relativo sem antecedente (what/whoever)."
+      }
+    ]
+  },
+  "rules_reference": {
+    "who": {
+      "ref": "Pessoas",
+      "usage": "Quem faz a ação (sujeito) ou objeto informal.",
+      "example_en": "The developer who built this app works fast.",
+      "example_pt": "O desenvolvedor que criou este app trabalha rápido.",
+      "warning": "Não use imediatamente após uma preposição (use 'whom')."
+    },
+    "whom": {
+      "ref": "Pessoas",
+      "usage": "Quem recebe a ação ou vem logo após preposição (formal).",
+      "example_en": "The person to whom you spoke is the manager.",
+      "example_pt": "A pessoa com quem você falou é o gerente.",
+      "warning": "Obrigatório quando a preposição aparece antes do pronome."
+    },
+    "which": {
+      "ref": "Coisas e animais",
+      "usage": "Coisas em geral, após preposição ou retoma a ideia inteira.",
+      "example_en": "My car, which is old, still runs great.",
+      "example_pt": "Meu carro, que é velho, ainda anda muito bem.",
+      "warning": "Não use para pessoas."
+    },
+    "that": {
+      "ref": "Pessoas e coisas",
+      "usage": "Substitui who/which em frases sem vírgulas e sem preposição antes.",
+      "example_en": "The laptop that is on the desk is mine.",
+      "example_pt": "O notebook que está na mesa é meu.",
+      "warning": "Proibido após vírgulas ou imediatamente após preposições."
+    },
+    "whose": {
+      "ref": "Pessoas e coisas",
+      "usage": "Indica posse (cujo/cuja).",
+      "example_en": "The student whose phone rang left the room.",
+      "example_pt": "O aluno cujo celular tocou saiu da sala.",
+      "warning": "Sempre vem seguido diretamente de um substantivo sem artigo."
+    },
+    "where": {
+      "ref": "Lugares",
+      "usage": "Onde a ação acontece (substitui in/at/on which).",
+      "example_en": "This is the office where I work every day.",
+      "example_pt": "Este é o escritório onde eu trabalho todo dia.",
+      "warning": "Não use se já houver uma preposição de lugar (in/at/on) sobrando na frase."
+    },
+    "when": {
+      "ref": "Tempo",
+      "usage": "Quando a ação acontece (substitui in/on/at which).",
+      "example_en": "I remember the day when we launched the site.",
+      "example_pt": "Eu me lembro do dia em que lançamos o site.",
+      "warning": "Não use se a preposição de tempo (on/in/at) já estiver escrita na frase."
+    },
+    "why": {
+      "ref": "Motivo",
+      "usage": "Explica a razão (após 'the reason').",
+      "example_en": "Tell me the reason why you changed the code.",
+      "example_pt": "Diga-me o motivo pelo qual você mudou o código.",
+      "warning": "Usado especificamente após substantivos de razão/motivo."
+    },
+    "what": {
+      "ref": "Coisa não nomeada ('o que')",
+      "usage": "Equivale a 'the thing which/that' — não possui antecedente.",
+      "example_en": "I didn't understand what you said.",
+      "example_pt": "Eu não entendi o que você disse.",
+      "warning": "Nunca use 'what' se o substantivo (ex: 'the book', 'everything') já estiver escrito antes."
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The developer works fast. He built this app.",
+      "sentence": "The developer ___ built this app works fast.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Pessoa fazendo a ação (substitui 'He'), sem vírgulas.",
+      "wrong_feedback": {
+        "which": "'Which' é usado para coisas ou animais, não para pessoas ('developer').",
+        "whose": "'Whose' indica posse e precisa de um substantivo logo depois, mas 'built' é verbo.",
+        "where": "'Where' indica lugar, enquanto 'developer' é uma pessoa."
+      }
+    },
+    {
+      "id": 2,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The laptop is mine. It is on the desk.",
+      "sentence": "The laptop ___ is on the desk is mine.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "whom"
+      ],
+      "tip": "Coisa (substitui 'It'), sem vírgulas.",
+      "wrong_feedback": {
+        "who": "'Who' se refere apenas a pessoas, não a objetos ('laptop').",
+        "whose": "'Whose' indica posse, mas aqui o pronome é o sujeito do verbo 'is'.",
+        "whom": "'Whom' é usado apenas para pessoas na função de objeto."
+      }
+    },
+    {
+      "id": 3,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "I remember the day. We launched the site on that day.",
+      "sentence": "I remember the day ___ we launched the site.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "whose"
+      ],
+      "tip": "Refere-se a tempo/data (substitui 'on that day').",
+      "wrong_feedback": {
+        "where": "'Where' indica lugar físico, mas 'day' é uma referência de tempo.",
+        "which": "Sem a preposição 'on', usa-se 'when' (ou 'that') para tempo, não 'which'.",
+        "whose": "'Whose' indica posse, o que não ocorre entre 'day' e 'we'."
+      }
+    },
+    {
+      "id": 4,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "This is the park. We walk there every morning.",
+      "sentence": "This is the park ___ we walk every morning.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "which",
+        "where",
+        "when",
+        "who"
+      ],
+      "tip": "Refere-se ao lugar onde a ação ocorre (substitui 'there').",
+      "wrong_feedback": {
+        "which": "A ação acontece dentro do parque ('there'), exigindo 'where' (pois não há 'in' na frase).",
+        "when": "'When' se refere a tempo, e 'park' é um lugar.",
+        "who": "'Who' é exclusivo para pessoas."
+      }
+    },
+    {
+      "id": 5,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The teacher is very patient. She explains grammar well.",
+      "sentence": "The teacher ___ explains grammar well is very patient.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "when"
+      ],
+      "tip": "Pessoa praticando a ação (substitui 'She'), sem vírgulas.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('teacher').",
+        "whose": "'Whose' pede um substantivo possuído depois, não o verbo 'explains'.",
+        "when": "'When' indica tempo, não pessoa."
+      }
+    },
+    {
+      "id": 6,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "I bought a phone. It has a great camera.",
+      "sentence": "I bought a phone ___ has a great camera.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Objeto (substitui 'It') como sujeito da segunda oração.",
+      "wrong_feedback": {
+        "who": "'Who' é usado somente para pessoas.",
+        "where": "'Phone' é um objeto praticando a ação ('has'), não um lugar.",
+        "whose": "'Whose' exige um substantivo logo após (ex: 'whose camera'), não um verbo ('has')."
+      }
+    },
+    {
+      "id": 7,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The dog barks at night. It lives next door.",
+      "sentence": "The dog ___ lives next door barks at night.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whom",
+        "where"
+      ],
+      "tip": "Animal (substitui 'It') em frase restritiva sem vírgulas.",
+      "wrong_feedback": {
+        "who": "De forma geral, animais não personificados usam 'which' ou 'that'.",
+        "whom": "'Whom' é exclusivo para pessoas na função de objeto.",
+        "where": "'Where' indica lugar, não um animal."
+      }
+    },
+    {
+      "id": 8,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "Do you know the man? He is talking to Sarah.",
+      "sentence": "Do you know the man ___ is talking to Sarah?",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Pessoa realizando a ação (substitui 'He').",
+      "wrong_feedback": {
+        "which": "'Which' não se aplica a pessoas ('the man').",
+        "whose": "'Whose' indica posse e não pode vir antes do verbo 'is'.",
+        "where": "'Where' é usado para lugares."
+      }
+    },
+    {
+      "id": 9,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "2020 was the year. Everything changed in that year.",
+      "sentence": "2020 was the year ___ everything changed.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "who"
+      ],
+      "tip": "Refere-se a tempo (substitui 'in that year').",
+      "wrong_feedback": {
+        "where": "'Where' indica espaço/lugar, mas 'year' é tempo.",
+        "which": "Como 'in' foi omitido, usa-se 'when' (ou 'that'), não 'which'.",
+        "who": "'Who' se refere apenas a pessoas."
+      }
+    },
+    {
+      "id": 10,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "That is the restaurant. We had dinner there.",
+      "sentence": "That is the restaurant ___ we had dinner.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "where",
+        "which",
+        "when",
+        "whose"
+      ],
+      "tip": "Indica o local da ação (substitui 'there').",
+      "wrong_feedback": {
+        "which": "Nós jantamos *no* restaurante ('there'), então o sentido é de lugar ('where'), não objeto.",
+        "when": "'Restaurant' é um local, não um período de tempo.",
+        "whose": "'Whose' indica posse, sem relação aqui."
+      }
+    },
+    {
+      "id": 11,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The bus arrives at eight. It goes to the airport.",
+      "sentence": "The bus ___ goes to the airport arrives at eight.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Meio de transporte/coisa (substitui 'It'), sem vírgulas.",
+      "wrong_feedback": {
+        "who": "'Who' é restrito a pessoas.",
+        "where": "O ônibus é o sujeito que vai ao aeroporto ('goes'), não um lugar onde algo ocorre.",
+        "whose": "'Whose' exige um substantivo logo depois, não o verbo 'goes'."
+      }
+    },
+    {
+      "id": 12,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "She thanked the doctor. He saved her cat.",
+      "sentence": "She thanked the doctor ___ saved her cat.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "when"
+      ],
+      "tip": "Pessoa praticando a ação (substitui 'He').",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('doctor').",
+        "whose": "'Whose' expressa posse, mas aqui 'doctor' é o sujeito de 'saved'.",
+        "when": "'When' refere-se a tempo."
+      }
+    },
+    {
+      "id": 13,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The guitar sounds warm. It has nylon strings.",
+      "sentence": "The guitar ___ has nylon strings sounds warm.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whom"
+      ],
+      "tip": "Objeto (substitui 'It') fazendo papel de sujeito.",
+      "wrong_feedback": {
+        "who": "'Who' é usado para pessoas, não instrumentos.",
+        "where": "'Guitar' é um objeto, não um lugar.",
+        "whom": "'Whom' é usado apenas para pessoas como objeto."
+      }
+    },
+    {
+      "id": 14,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "I love the city. I was born there.",
+      "sentence": "I love the city ___ I was born.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "which",
+        "where",
+        "when",
+        "whose"
+      ],
+      "tip": "Lugar onde ocorreu o nascimento (substitui 'there').",
+      "wrong_feedback": {
+        "which": "Sem a preposição 'in' na frase, o lugar onde a ação ocorre pede 'where'.",
+        "when": "'City' é um lugar, não tempo.",
+        "whose": "'Whose' indica posse, o que não se aplica aqui."
+      }
+    },
+    {
+      "id": 15,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Summer is the season. People travel more in that season.",
+      "sentence": "Summer is the season ___ people travel more.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "who"
+      ],
+      "tip": "Período de tempo (substitui 'in that season').",
+      "wrong_feedback": {
+        "where": "'Season' (estação do ano) é tempo, não lugar.",
+        "which": "Como 'in' não aparece na frase, usa-se 'when' (ou 'that'), não 'which'.",
+        "who": "'Who' refere-se apenas a pessoas."
+      }
+    },
+    {
+      "id": 16,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The students passed the test. They studied hard.",
+      "sentence": "The students ___ studied hard passed the test.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Pessoas praticando a ação (substitui 'They').",
+      "wrong_feedback": {
+        "which": "'Which' não se refere a pessoas ('students').",
+        "whose": "'Whose' indica posse, mas 'studied' é verbo.",
+        "where": "'Where' indica lugar."
+      }
+    },
+    {
+      "id": 17,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "We watched a movie. It won three awards.",
+      "sentence": "We watched a movie ___ won three awards.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "when",
+        "whose"
+      ],
+      "tip": "Coisa/obra (substitui 'It'), sem vírgulas.",
+      "wrong_feedback": {
+        "who": "'Who' é exclusivo para pessoas.",
+        "when": "'Movie' é uma obra/coisa, não uma data ou período.",
+        "whose": "'Whose' exige um substantivo possuído logo depois, não o verbo 'won'."
+      }
+    },
+    {
+      "id": 18,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The baker makes fresh bread. He opens the shop at 6 AM.",
+      "sentence": "The baker ___ opens the shop at 6 AM makes fresh bread.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Pessoa (substitui 'He') como sujeito da ação.",
+      "wrong_feedback": {
+        "which": "'Which' é usado para coisas, não para o padeiro ('baker').",
+        "where": "'Where' indica lugar, não pessoa.",
+        "whose": "'Whose' indica posse e precisa de um substantivo em seguida."
+      }
+    },
+    {
+      "id": 19,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "This is the hospital. My brother works there.",
+      "sentence": "This is the hospital ___ my brother works.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "which",
+        "where",
+        "when",
+        "who"
+      ],
+      "tip": "Local de trabalho (substitui 'there').",
+      "wrong_feedback": {
+        "which": "Indica onde ele trabalha ('there'), sem 'in/at' na frase — exige 'where'.",
+        "when": "'Hospital' é um lugar, não tempo.",
+        "who": "'Who' se refere a pessoas."
+      }
+    },
+    {
+      "id": 20,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "I like songs. They have a fast rhythm.",
+      "sentence": "I like songs ___ have a fast rhythm.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Coisas no plural (substitui 'They'), sem vírgulas.",
+      "wrong_feedback": {
+        "who": "'Who' é apenas para pessoas.",
+        "whose": "'Whose' exige um substantivo depois, não o verbo 'have'.",
+        "where": "'Songs' são coisas, não lugares."
+      }
+    },
+    {
+      "id": 21,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Friday is the day. We finish our tasks on that day.",
+      "sentence": "Friday is the day ___ we finish our tasks.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "whose"
+      ],
+      "tip": "Dia específico/tempo (substitui 'on that day').",
+      "wrong_feedback": {
+        "where": "'Day' refere-se a tempo, não lugar.",
+        "which": "Sem a preposição 'on' escrita, usa-se 'when' (ou 'that'), não 'which'.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 22,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The girl won the race. She wears a blue jacket.",
+      "sentence": "The girl ___ wears a blue jacket won the race.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "whom"
+      ],
+      "tip": "Pessoa (substitui 'She') praticando a ação.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('girl').",
+        "whose": "'Whose' indica posse e precisa de um substantivo depois, não o verbo 'wears'.",
+        "whom": "'Whom' não funciona como sujeito de verbos ('wears')."
+      }
+    },
+    {
+      "id": 23,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The key is missing. It opens the front door.",
+      "sentence": "The key ___ opens the front door is missing.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Objeto (substitui 'It'), sem vírgulas.",
+      "wrong_feedback": {
+        "who": "'Who' é restrito a pessoas.",
+        "where": "'Key' é um objeto fazendo a ação ('opens'), não um lugar.",
+        "whose": "'Whose' pede um substantivo logo depois, não o verbo 'opens'."
+      }
+    },
+    {
+      "id": 24,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "They visited the museum. Ancient art is displayed there.",
+      "sentence": "They visited the museum ___ ancient art is displayed.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "which",
+        "where",
+        "when",
+        "who"
+      ],
+      "tip": "Lugar onde algo ocorre (substitui 'there').",
+      "wrong_feedback": {
+        "which": "A arte é exibida *no* museu ('there'), então pede 'where' (sem 'in' na frase).",
+        "when": "'Museum' é um espaço físico, não tempo.",
+        "who": "'Who' se refere apenas a pessoas."
+      }
+    },
+    {
+      "id": 25,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The athlete broke the record. He trained for five years.",
+      "sentence": "The athlete ___ trained for five years broke the record.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "when"
+      ],
+      "tip": "Pessoa (substitui 'He') realizando a ação.",
+      "wrong_feedback": {
+        "which": "'Which' não se aplica a pessoas ('athlete').",
+        "whose": "'Whose' indica posse, mas aqui 'athlete' é o sujeito de 'trained'.",
+        "when": "'When' indica tempo."
+      }
+    },
+    {
+      "id": 26,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The mechanic fixed our car. He works down the street.",
+      "sentence": "The mechanic ___ fixed our car works down the street.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Pessoa praticando a ação (substitui 'He'), sem vírgulas.",
+      "wrong_feedback": {
+        "which": "'Which' é para coisas, não para o mecânico ('mechanic').",
+        "whose": "'Whose' indica posse e exige um substantivo em seguida, não o verbo 'fixed'.",
+        "where": "'Where' indica lugar, não pessoa."
+      }
+    },
+    {
+      "id": 27,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The bridge connects the two islands. It was built last year.",
+      "sentence": "The bridge ___ connects the two islands was built last year.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Construção/coisa (substitui 'It') atuando como sujeito.",
+      "wrong_feedback": {
+        "who": "'Who' refere-se apenas a pessoas.",
+        "where": "A ponte é o sujeito que liga as ilhas ('connects'), não um local onde algo acontece.",
+        "whose": "'Whose' indica posse, mas aqui 'connects' é verbo."
+      }
+    },
+    {
+      "id": 28,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Morning is the time. I feel most productive then.",
+      "sentence": "Morning is the time ___ I feel most productive.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "who"
+      ],
+      "tip": "Período do dia/tempo (substitui 'then').",
+      "wrong_feedback": {
+        "where": "'Time' (período) indica tempo, não lugar.",
+        "which": "Sem preposição escrita na frase, usa-se 'when' (ou 'that'), não 'which'.",
+        "who": "'Who' se refere apenas a pessoas."
+      }
+    },
+    {
+      "id": 29,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "That is the library. Students study quietly there.",
+      "sentence": "That is the library ___ students study quietly.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "where",
+        "which",
+        "when",
+        "whose"
+      ],
+      "tip": "Lugar onde a ação acontece (substitui 'there').",
+      "wrong_feedback": {
+        "which": "Os alunos estudam *na* biblioteca ('there'), exigindo 'where' (pois não há 'in').",
+        "when": "'Library' é um espaço físico, não tempo.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 30,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The nurse checked my blood pressure. She was very kind.",
+      "sentence": "The nurse ___ checked my blood pressure was very kind.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whom",
+        "whose"
+      ],
+      "tip": "Pessoa praticando a ação (substitui 'She').",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('nurse').",
+        "whom": "'Whom' não funciona como sujeito do verbo 'checked'.",
+        "whose": "'Whose' pede um substantivo possuído, não um verbo."
+      }
+    },
+    {
+      "id": 31,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The package arrived today. It contains my new keyboard.",
+      "sentence": "The package ___ arrived today contains my new keyboard.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Objeto (substitui 'It') como sujeito da oração.",
+      "wrong_feedback": {
+        "who": "'Who' é exclusivo para pessoas.",
+        "where": "'Package' é um objeto, não um lugar.",
+        "whose": "'Whose' indica posse, mas 'arrived' é verbo."
+      }
+    },
+    {
+      "id": 32,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The artist painted a mural. He lives in this neighborhood.",
+      "sentence": "The artist ___ lives in this neighborhood painted a mural.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Pessoa realizando a ação (substitui 'He').",
+      "wrong_feedback": {
+        "which": "'Which' não se aplica a pessoas ('artist').",
+        "whose": "'Whose' indica posse e precisa de um substantivo depois.",
+        "where": "'Where' indica lugar."
+      }
+    },
+    {
+      "id": 33,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "I remember the night. The power went out on that night.",
+      "sentence": "I remember the night ___ the power went out.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "whose"
+      ],
+      "tip": "Referência de tempo (substitui 'on that night').",
+      "wrong_feedback": {
+        "where": "'Night' é tempo, não lugar.",
+        "which": "Como 'on' não aparece na frase, usa-se 'when' (ou 'that'), não 'which'.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 34,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "This is the gym. I work out there three times a week.",
+      "sentence": "This is the gym ___ I work out three times a week.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "which",
+        "where",
+        "when",
+        "who"
+      ],
+      "tip": "Local da atividade (substitui 'there').",
+      "wrong_feedback": {
+        "which": "O treino ocorre *na* academia ('there'), pedindo 'where' (sem 'at/in' na frase).",
+        "when": "'Gym' é um lugar, não tempo.",
+        "who": "'Who' se refere apenas a pessoas."
+      }
+    },
+    {
+      "id": 35,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The tree gives great shade. It grows in our backyard.",
+      "sentence": "The tree ___ grows in our backyard gives great shade.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Elemento da natureza/coisa (substitui 'It'), sem vírgulas.",
+      "wrong_feedback": {
+        "who": "'Who' é restrito a pessoas.",
+        "where": "A árvore é o sujeito que cresce ('grows'), não um lugar onde algo ocorre.",
+        "whose": "'Whose' indica posse, mas 'grows' é verbo."
+      }
+    },
+    {
+      "id": 36,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The chef prepared a special dish. She trained in Italy.",
+      "sentence": "The chef ___ trained in Italy prepared a special dish.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "when"
+      ],
+      "tip": "Pessoa praticando a ação (substitui 'She').",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('chef').",
+        "whose": "'Whose' exige um substantivo possuído depois, não o verbo 'trained'.",
+        "when": "'When' indica tempo."
+      }
+    },
+    {
+      "id": 37,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The app saves battery. It closes background tasks.",
+      "sentence": "The app ___ closes background tasks saves battery.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whom"
+      ],
+      "tip": "Software/coisa (substitui 'It') como sujeito.",
+      "wrong_feedback": {
+        "who": "'Who' se refere apenas a pessoas.",
+        "where": "'App' é um software/coisa, não um lugar físico.",
+        "whom": "'Whom' é exclusivo para pessoas."
+      }
+    },
+    {
+      "id": 38,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Autumn is the season. Leaves fall from the trees then.",
+      "sentence": "Autumn is the season ___ leaves fall from the trees.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "whose"
+      ],
+      "tip": "Estação do ano/tempo (substitui 'then').",
+      "wrong_feedback": {
+        "where": "'Season' indica tempo, não lugar.",
+        "which": "Sem preposição escrita na frase, usa-se 'when' (ou 'that').",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 39,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "We found a quiet beach. Nobody goes there in winter.",
+      "sentence": "We found a quiet beach ___ nobody goes in winter.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "where",
+        "which",
+        "when",
+        "who"
+      ],
+      "tip": "Lugar onde ninguém vai (substitui 'there').",
+      "wrong_feedback": {
+        "which": "Indica deslocamento/presença no local ('there'), sem 'to' escrito — exige 'where'.",
+        "when": "'Beach' é um lugar, não tempo.",
+        "who": "'Who' é apenas para pessoas."
+      }
+    },
+    {
+      "id": 40,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The volunteers helped the victims. They arrived early.",
+      "sentence": "The volunteers ___ arrived early helped the victims.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Pessoas praticando a ação (substitui 'They').",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('volunteers').",
+        "whose": "'Whose' indica posse, mas 'arrived' é verbo.",
+        "where": "'Where' indica lugar."
+      }
+    },
+    {
+      "id": 41,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The train leaves at noon. It goes directly to the coast.",
+      "sentence": "The train ___ goes directly to the coast leaves at noon.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Transporte/coisa (substitui 'It') atuando como sujeito.",
+      "wrong_feedback": {
+        "who": "'Who' é restrito a pessoas.",
+        "where": "O trem é o sujeito da ação ('goes'), não um lugar.",
+        "whose": "'Whose' exige um substantivo logo depois."
+      }
+    },
+    {
+      "id": 42,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The lawyer won the case. He defended the small company.",
+      "sentence": "The lawyer ___ defended the small company won the case.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whom",
+        "whose"
+      ],
+      "tip": "Pessoa praticando a ação (substitui 'He').",
+      "wrong_feedback": {
+        "which": "'Which' não se aplica a pessoas ('lawyer').",
+        "whom": "'Whom' não atua como sujeito de verbos ('defended').",
+        "whose": "'Whose' indica posse, mas 'defended' é verbo."
+      }
+    },
+    {
+      "id": 43,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Sunday is the day. My whole family gathers for lunch then.",
+      "sentence": "Sunday is the day ___ my whole family gathers for lunch.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "who"
+      ],
+      "tip": "Dia da semana/tempo (substitui 'then').",
+      "wrong_feedback": {
+        "where": "'Day' refere-se a tempo, não lugar.",
+        "which": "Sem preposição ('on') na frase, usa-se 'when' (ou 'that').",
+        "who": "'Who' se refere apenas a pessoas."
+      }
+    },
+    {
+      "id": 44,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "That is the school. I learned English there.",
+      "sentence": "That is the school ___ I learned English.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "where",
+        "which",
+        "when",
+        "whose"
+      ],
+      "tip": "Lugar onde o aprendizado ocorreu (substitui 'there').",
+      "wrong_feedback": {
+        "which": "O aprendizado aconteceu *na* escola ('there'), exigindo 'where' (pois não há 'at/in').",
+        "when": "'School' é um lugar, não tempo.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 45,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The bird sings every dawn. It nests in our garden.",
+      "sentence": "The bird ___ nests in our garden sings every dawn.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Animal (substitui 'It') em oração restritiva.",
+      "wrong_feedback": {
+        "who": "Animais em geral usam 'which' ou 'that'.",
+        "where": "O pássaro é o sujeito que faz ninho ('nests'), não um lugar.",
+        "whose": "'Whose' indica posse, mas 'nests' é verbo."
+      }
+    },
+    {
+      "id": 46,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The engineers designed a new bridge. They work for the city.",
+      "sentence": "The engineers ___ work for the city designed a new bridge.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Pessoas praticando a ação (substitui 'They').",
+      "wrong_feedback": {
+        "which": "'Which' não se refere a pessoas ('engineers').",
+        "whose": "'Whose' pede um substantivo possuído depois, não o verbo 'work'.",
+        "where": "'Where' indica lugar."
+      }
+    },
+    {
+      "id": 47,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The medicine reduced the fever. She took it at night.",
+      "sentence": "The medicine ___ reduced the fever worked fast.",
+      "accepted": [
+        "which",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Substância/coisa (substitui 'It') como sujeito.",
+      "wrong_feedback": {
+        "who": "'Who' é exclusivo para pessoas.",
+        "where": "'Medicine' é uma coisa, não um lugar.",
+        "whose": "'Whose' exige um substantivo logo após."
+      }
+    },
+    {
+      "id": 48,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Childhood is the stage. People make lifelong friends then.",
+      "sentence": "Childhood is the stage ___ people make lifelong friends.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "whose"
+      ],
+      "tip": "Fase da vida/tempo (substitui 'then').",
+      "wrong_feedback": {
+        "where": "'Stage' (fase da vida) indica tempo, não espaço físico.",
+        "which": "Sem preposição escrita ('in/at'), usa-se 'when' (ou 'that').",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 49,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "This is the bakery. They sell the best sourdough bread there.",
+      "sentence": "This is the bakery ___ they sell the best sourdough bread.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "which",
+        "where",
+        "when",
+        "who"
+      ],
+      "tip": "Lugar onde vendem o pão (substitui 'there').",
+      "wrong_feedback": {
+        "which": "Eles vendem *na* padaria ('there'), pedindo 'where' (sem 'in/at' na frase).",
+        "when": "'Bakery' é um local, não tempo.",
+        "who": "'Who' é apenas para pessoas."
+      }
+    },
+    {
+      "id": 50,
+      "level": 1,
+      "clause_type": "defining",
+      "grammar_role": "subject",
+      "source_sentences": "The musician plays five instruments. He performed last night.",
+      "sentence": "The musician ___ performed last night plays five instruments.",
+      "accepted": [
+        "who",
+        "that"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "whom"
+      ],
+      "tip": "Pessoa praticando a ação (substitui 'He').",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('musician').",
+        "whose": "'Whose' indica posse, mas 'performed' é verbo.",
+        "whom": "'Whom' não funciona como sujeito de verbos ('performed')."
+      }
+    },
+    {
+      "id": 51,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The student left the room. His phone rang.",
+      "sentence": "The student ___ phone rang left the room.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "whom"
+      ],
+      "tip": "Indica posse (substitui 'His': o celular pertence ao estudante).",
+      "wrong_feedback": {
+        "who": "Há um substantivo possuído logo após ('phone'), o que exige 'whose', não 'who'.",
+        "which": "'Which' não expressa relação de posse ('His phone').",
+        "whom": "'Whom' não indica posse entre 'student' e 'phone'."
+      }
+    },
+    {
+      "id": 52,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Tell me the reason. You changed the code for this reason.",
+      "sentence": "Tell me the reason ___ you changed the code.",
+      "accepted": [
+        "why",
+        "that"
+      ],
+      "options": [
+        "which",
+        "why",
+        "where",
+        "whose"
+      ],
+      "tip": "Explica o motivo (vem logo após 'the reason').",
+      "wrong_feedback": {
+        "which": "Após 'the reason' sem preposição ('for'), usa-se 'why' (ou 'that').",
+        "where": "'Where' indica lugar, enquanto 'reason' pede motivo ('why').",
+        "whose": "'Whose' indica posse, não causa."
+      }
+    },
+    {
+      "id": 53,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "I bought a house. Its roof needs repair.",
+      "sentence": "I bought a house ___ roof needs repair.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "which",
+        "whose",
+        "where",
+        "that"
+      ],
+      "tip": "Indica posse de coisa (substitui 'Its': o telhado pertence à casa).",
+      "wrong_feedback": {
+        "which": "'Which' não substitui o possessivo 'Its' antes do substantivo 'roof'.",
+        "where": "O foco aqui é a posse do telhado ('Its roof'), não uma ação ocorrendo na casa.",
+        "that": "'That' não tem valor possessivo para substituir 'Its'."
+      }
+    },
+    {
+      "id": 54,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "We met a woman. Her brother is a pilot.",
+      "sentence": "We met a woman ___ brother is a pilot.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "tip": "Indica parentesco/posse (substitui 'Her').",
+      "wrong_feedback": {
+        "who": "O irmão pertence à mulher ('Her brother'), exigindo o possessivo 'whose'.",
+        "whom": "'Whom' não substitui adjetivos possessivos como 'Her'.",
+        "which": "'Which' não é usado para pessoas nem indica posse."
+      }
+    },
+    {
+      "id": 55,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "That is the reason. He arrived late for this reason.",
+      "sentence": "That is the reason ___ he arrived late.",
+      "accepted": [
+        "why",
+        "that"
+      ],
+      "options": [
+        "why",
+        "where",
+        "when",
+        "which"
+      ],
+      "tip": "Motivo/causa introduzido por 'the reason'.",
+      "wrong_feedback": {
+        "where": "'Reason' expressa causa, não local.",
+        "when": "'Reason' não é tempo, mesmo que a frase fale sobre chegar atrasado.",
+        "which": "Sem preposição antes, 'the reason' pede 'why' ou 'that'."
+      }
+    },
+    {
+      "id": 56,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The company hired a designer. Her portfolio impressed everyone.",
+      "sentence": "The company hired a designer ___ portfolio impressed everyone.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "whom"
+      ],
+      "tip": "Posse (substitui 'Her': o portfólio da designer).",
+      "wrong_feedback": {
+        "who": "Logo após a lacuna vem 'portfolio' (posse), então precisa ser 'whose'.",
+        "which": "'Which' não expressa posse nem se refere a pessoas.",
+        "whom": "'Whom' não indica relação de posse."
+      }
+    },
+    {
+      "id": 57,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "They adopted a dog. Its leg was injured.",
+      "sentence": "They adopted a dog ___ leg was injured.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "which",
+        "whose",
+        "who",
+        "that"
+      ],
+      "tip": "Posse aplicada a animal (substitui 'Its').",
+      "wrong_feedback": {
+        "which": "'Which' não substitui 'Its' antes do substantivo 'leg'.",
+        "who": "'Who' não indica posse ('Its leg').",
+        "that": "'That' não expressa posse."
+      }
+    },
+    {
+      "id": 58,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "I don't know the reason. The server crashed for this reason.",
+      "sentence": "I don't know the reason ___ the server crashed.",
+      "accepted": [
+        "why",
+        "that"
+      ],
+      "options": [
+        "which",
+        "why",
+        "where",
+        "when"
+      ],
+      "tip": "Explica a causa após 'the reason'.",
+      "wrong_feedback": {
+        "which": "Após 'the reason', usa-se 'why' (ou 'that'), não 'which'.",
+        "where": "'Reason' não é lugar.",
+        "when": "'Reason' pede explicação de motivo ('why'), não tempo."
+      }
+    },
+    {
+      "id": 59,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The author won a prize. His book became a bestseller.",
+      "sentence": "The author ___ book became a bestseller won a prize.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "tip": "Posse (substitui 'His': o livro do autor).",
+      "wrong_feedback": {
+        "who": "'Book' é um substantivo pertencente ao autor ('His book'), exigindo 'whose'.",
+        "whom": "'Whom' não tem função possessiva.",
+        "which": "'Which' não se refere a pessoas nem expressa posse."
+      }
+    },
+    {
+      "id": 60,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "We stayed at a hotel. Its pool was heated.",
+      "sentence": "We stayed at a hotel ___ pool was heated.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "where",
+        "which",
+        "whose",
+        "that"
+      ],
+      "tip": "Posse (substitui 'Its': a piscina pertence ao hotel, não é 'onde').",
+      "wrong_feedback": {
+        "where": "Armadilha comum: embora 'hotel' seja um lugar, aqui falamos da piscina *do* hotel ('Its pool' = 'whose').",
+        "which": "'Which' não substitui o possessivo 'Its'.",
+        "that": "'That' não indica posse."
+      }
+    },
+    {
+      "id": 61,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "She explained the reason. She quit her job for that reason.",
+      "sentence": "She explained the reason ___ she quit her job.",
+      "accepted": [
+        "why",
+        "that"
+      ],
+      "options": [
+        "why",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Motivo após a palavra 'reason'.",
+      "wrong_feedback": {
+        "which": "Sem preposição antes, 'reason' exige 'why' ou 'that'.",
+        "where": "'Reason' indica motivo, não local.",
+        "whose": "'Whose' expressa posse."
+      }
+    },
+    {
+      "id": 62,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The man called the police. His car was stolen.",
+      "sentence": "The man ___ car was stolen called the police.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      "tip": "Posse (substitui 'His': o carro do homem).",
+      "wrong_feedback": {
+        "who": "Há posse ('His car') logo após a lacuna, então o correto é 'whose'.",
+        "whom": "'Whom' não substitui 'His'.",
+        "which": "'Which' não se aplica a pessoas nem a posse."
+      }
+    },
+    {
+      "id": 63,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "There was a time. People wrote letters by hand at that time.",
+      "sentence": "There was a time ___ people wrote letters by hand.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "why"
+      ],
+      "tip": "Referência temporal (substitui 'at that time').",
+      "wrong_feedback": {
+        "where": "'Time' (época) indica tempo, não lugar.",
+        "which": "Sem a preposição 'at', usa-se 'when' (ou 'that'), não 'which'.",
+        "why": "'Why' só é usado para motivos/razões."
+      }
+    },
+    {
+      "id": 64,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "I have a friend. His father speaks five languages.",
+      "sentence": "I have a friend ___ father speaks five languages.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "tip": "Posse/relação familiar (substitui 'His').",
+      "wrong_feedback": {
+        "who": "Substitui 'His' antes de 'father', exigindo 'whose'.",
+        "whom": "'Whom' não expressa posse ou parentesco.",
+        "which": "'Which' não é usado para pessoas."
+      }
+    },
+    {
+      "id": 65,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "This is the café. We met each other here.",
+      "sentence": "This is the café ___ we met each other.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "where",
+        "which",
+        "whose",
+        "when"
+      ],
+      "tip": "Lugar do encontro (substitui 'here').",
+      "wrong_feedback": {
+        "which": "A ação ocorreu *no* café ('here'), exigindo 'where' (pois não há 'in/at').",
+        "whose": "'Whose' indica posse, sem sentido aqui.",
+        "when": "'Café' é um lugar, não tempo."
+      }
+    },
+    {
+      "id": 66,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "He has a phone. Its battery lasts three days.",
+      "sentence": "He has a phone ___ battery lasts three days.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "which",
+        "whose",
+        "that",
+        "where"
+      ],
+      "tip": "Posse de objeto (substitui 'Its': a bateria do celular).",
+      "wrong_feedback": {
+        "which": "'Which' não substitui 'Its' antes de 'battery'.",
+        "that": "'That' não possui forma possessiva.",
+        "where": "Trata-se da bateria *do* aparelho ('whose'), não de um lugar."
+      }
+    },
+    {
+      "id": 67,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Nobody understood the reason. The game was canceled for that reason.",
+      "sentence": "Nobody understood the reason ___ the game was canceled.",
+      "accepted": [
+        "why",
+        "that"
+      ],
+      "options": [
+        "which",
+        "why",
+        "where",
+        "whose"
+      ],
+      "tip": "Motivo ligado diretamente a 'the reason'.",
+      "wrong_feedback": {
+        "which": "Depois de 'the reason' sem preposição, usa-se 'why' ou 'that'.",
+        "where": "'Reason' não é local.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 68,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The neighbor apologized. Her dog dug up our garden.",
+      "sentence": "The neighbor ___ dog dug up our garden apologized.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      "tip": "Posse (substitui 'Her': o cachorro da vizinha).",
+      "wrong_feedback": {
+        "who": "O cachorro pertence à vizinha ('Her dog'), pedindo 'whose'.",
+        "whom": "'Whom' não indica posse.",
+        "which": "'Which' não é usado para pessoas ('neighbor')."
+      }
+    },
+    {
+      "id": 69,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Midnight is the moment. The fireworks start at that moment.",
+      "sentence": "Midnight is the moment ___ the fireworks start.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "whose"
+      ],
+      "tip": "Momento no tempo (substitui 'at that moment').",
+      "wrong_feedback": {
+        "where": "'Moment' indica tempo, não lugar.",
+        "which": "Sem a preposição 'at' na frase, usa-se 'when' (ou 'that').",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 70,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "They visited a village. Its streets are made of stone.",
+      "sentence": "They visited a village ___ streets are made of stone.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "where",
+        "whose",
+        "which",
+        "that"
+      ],
+      "tip": "Posse (substitui 'Its': as ruas pertencem à vila).",
+      "wrong_feedback": {
+        "where": "Embora 'village' seja lugar, 'streets' é um substantivo possuído ('Its streets' = 'whose').",
+        "which": "'Which' não substitui 'Its'.",
+        "that": "'That' não tem valor possessivo."
+      }
+    },
+    {
+      "id": 71,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The players congratulated the captain. His goal won the match.",
+      "sentence": "The players congratulated the captain ___ goal won the match.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "tip": "Posse (substitui 'His': o gol do capitão).",
+      "wrong_feedback": {
+        "who": "Logo após a lacuna vem 'goal' ('His goal'), o que exige 'whose'.",
+        "whom": "'Whom' não substitui possessivos.",
+        "which": "'Which' não é usado para pessoas."
+      }
+    },
+    {
+      "id": 72,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Can you tell me the reason? You deleted the file for this reason.",
+      "sentence": "Can you tell me the reason ___ you deleted the file?",
+      "accepted": [
+        "why",
+        "that"
+      ],
+      "options": [
+        "why",
+        "which",
+        "where",
+        "when"
+      ],
+      "tip": "Causa/motivo após 'the reason'.",
+      "wrong_feedback": {
+        "which": "Sem 'for' antes da lacuna, 'the reason' pede 'why' ou 'that'.",
+        "where": "'Reason' não é lugar.",
+        "when": "'Reason' pede motivo, não tempo."
+      }
+    },
+    {
+      "id": 73,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The artist lives in Paris. Her paintings are famous worldwide.",
+      "sentence": "The artist ___ paintings are famous worldwide lives in Paris.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      "tip": "Posse (substitui 'Her': as pinturas da artista).",
+      "wrong_feedback": {
+        "who": "Substitui 'Her' antes de 'paintings', exigindo 'whose'.",
+        "whom": "'Whom' não expressa posse.",
+        "which": "'Which' não se refere a pessoas."
+      }
+    },
+    {
+      "id": 74,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "That is the studio. They recorded the album there.",
+      "sentence": "That is the studio ___ they recorded the album.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "which",
+        "where",
+        "whose",
+        "when"
+      ],
+      "tip": "Lugar onde ocorreu a gravação (substitui 'there').",
+      "wrong_feedback": {
+        "which": "Eles gravaram *no* estúdio ('there'), pedindo 'where' (sem 'in' na frase).",
+        "whose": "'Whose' exige um substantivo possuído, mas 'they' é sujeito.",
+        "when": "'Studio' é um local, não tempo."
+      }
+    },
+    {
+      "id": 75,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "We found a tree. Its leaves turn bright red in autumn.",
+      "sentence": "We found a tree ___ leaves turn bright red in autumn.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "which",
+        "whose",
+        "where",
+        "that"
+      ],
+      "tip": "Posse (substitui 'Its': as folhas da árvore).",
+      "wrong_feedback": {
+        "which": "'Which' não substitui 'Its' antes de 'leaves'.",
+        "where": "Trata-se das folhas *da* árvore ('whose'), não de um local.",
+        "that": "'That' não indica posse."
+      }
+    },
+    {
+      "id": 76,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The girl smiled at me. Her backpack was open.",
+      "sentence": "The girl ___ backpack was open smiled at me.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      "tip": "Posse (substitui 'Her': a mochila da garota).",
+      "wrong_feedback": {
+        "who": "Logo após a lacuna vem 'backpack' ('Her backpack'), exigindo 'whose'.",
+        "whom": "'Whom' não substitui possessivos.",
+        "which": "'Which' não é usado para pessoas."
+      }
+    },
+    {
+      "id": 77,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Is there a reason? They postponed the meeting for that reason.",
+      "sentence": "Is there a reason ___ they postponed the meeting?",
+      "accepted": [
+        "why",
+        "that"
+      ],
+      "options": [
+        "why",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Motivo ligado a 'a reason'.",
+      "wrong_feedback": {
+        "which": "Sem preposição antes, 'reason' exige 'why' ou 'that'.",
+        "where": "'Reason' não é lugar.",
+        "whose": "'Whose' expressa posse."
+      }
+    },
+    {
+      "id": 78,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "I reviewed a laptop. Its keyboard felt very comfortable.",
+      "sentence": "I reviewed a laptop ___ keyboard felt very comfortable.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "which",
+        "whose",
+        "that",
+        "where"
+      ],
+      "tip": "Posse de objeto (substitui 'Its': o teclado do notebook).",
+      "wrong_feedback": {
+        "which": "'Which' não substitui 'Its' antes de 'keyboard'.",
+        "that": "'That' não tem valor possessivo.",
+        "where": "Fala-se do teclado *do* notebook ('whose'), não de um lugar."
+      }
+    },
+    {
+      "id": 79,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The doctor treated a patient. His symptoms were unusual.",
+      "sentence": "The doctor treated a patient ___ symptoms were unusual.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "tip": "Posse (substitui 'His': os sintomas do paciente).",
+      "wrong_feedback": {
+        "who": "Substitui 'His' antes de 'symptoms', exigindo 'whose'.",
+        "whom": "'Whom' não expressa posse.",
+        "which": "'Which' não se refere a pessoas."
+      }
+    },
+    {
+      "id": 80,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "1998 was the year. My parents bought this house in that year.",
+      "sentence": "1998 was the year ___ my parents bought this house.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "why"
+      ],
+      "tip": "Referência temporal (substitui 'in that year').",
+      "wrong_feedback": {
+        "where": "'Year' indica tempo, não lugar.",
+        "which": "Sem 'in' na frase, usa-se 'when' (ou 'that').",
+        "why": "'Why' indica motivo."
+      }
+    },
+    {
+      "id": 81,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "We hired a technician. His experience solved the network bug.",
+      "sentence": "We hired a technician ___ experience solved the network bug.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      "tip": "Posse/atributo (substitui 'His': a experiência do técnico).",
+      "wrong_feedback": {
+        "who": "Logo após vem 'experience' ('His experience'), pedindo 'whose'.",
+        "whom": "'Whom' não substitui 'His'.",
+        "which": "'Which' não é usado para pessoas."
+      }
+    },
+    {
+      "id": 82,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "They rescued a cat. Its collar had a phone number.",
+      "sentence": "They rescued a cat ___ collar had a phone number.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "which",
+        "whose",
+        "who",
+        "that"
+      ],
+      "tip": "Posse de animal (substitui 'Its': a coleira do gato).",
+      "wrong_feedback": {
+        "which": "'Which' não substitui 'Its' antes de 'collar'.",
+        "who": "'Who' não expressa posse.",
+        "that": "'That' não tem forma possessiva."
+      }
+    },
+    {
+      "id": 83,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "That is the main reason. I chose this framework for that reason.",
+      "sentence": "That is the main reason ___ I chose this framework.",
+      "accepted": [
+        "why",
+        "that"
+      ],
+      "options": [
+        "which",
+        "why",
+        "where",
+        "when"
+      ],
+      "tip": "Motivo após 'the main reason'.",
+      "wrong_feedback": {
+        "which": "Após 'reason' sem preposição, usa-se 'why' ou 'that'.",
+        "where": "'Reason' não é lugar.",
+        "when": "'Reason' pede motivo, não tempo."
+      }
+    },
+    {
+      "id": 84,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "She works for a startup. Its founders are from Brazil.",
+      "sentence": "She works for a startup ___ founders are from Brazil.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "where",
+        "which",
+        "whose",
+        "that"
+      ],
+      "tip": "Posse institucional (substitui 'Its': os fundadores da startup).",
+      "wrong_feedback": {
+        "where": "Embora 'startup' possa parecer local, 'founders' é substantivo possuído ('Its founders' = 'whose').",
+        "which": "'Which' não substitui 'Its'.",
+        "that": "'That' não indica posse."
+      }
+    },
+    {
+      "id": 85,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "This is the lab. Scientists test new batteries there.",
+      "sentence": "This is the lab ___ scientists test new batteries.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "where",
+        "which",
+        "whose",
+        "when"
+      ],
+      "tip": "Lugar onde os testes ocorrem (substitui 'there').",
+      "wrong_feedback": {
+        "which": "Eles testam *no* laboratório ('there'), exigindo 'where' (sem 'in').",
+        "whose": "'Whose' exige um substantivo possuído, mas 'scientists' é sujeito.",
+        "when": "'Lab' é lugar, não tempo."
+      }
+    },
+    {
+      "id": 86,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The singer thanked the fans. Their support kept her going.",
+      "sentence": "The singer thanked the fans ___ support kept her going.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "tip": "Posse no plural (substitui 'Their': o apoio dos fãs).",
+      "wrong_feedback": {
+        "who": "Substitui 'Their' antes de 'support', exigindo 'whose'.",
+        "whom": "'Whom' não substitui 'Their'.",
+        "which": "'Which' não é usado para pessoas."
+      }
+    },
+    {
+      "id": 87,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "He never told us the reason. He left the party early for that reason.",
+      "sentence": "He never told us the reason ___ he left the party early.",
+      "accepted": [
+        "why",
+        "that"
+      ],
+      "options": [
+        "why",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Motivo ligado a 'the reason'.",
+      "wrong_feedback": {
+        "which": "Sem preposição antes, 'the reason' pede 'why' ou 'that'.",
+        "where": "'Reason' não é lugar.",
+        "whose": "'Whose' expressa posse."
+      }
+    },
+    {
+      "id": 88,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "I read an article. Its conclusion was surprising.",
+      "sentence": "I read an article ___ conclusion was surprising.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "which",
+        "whose",
+        "that",
+        "where"
+      ],
+      "tip": "Posse de coisa/texto (substitui 'Its': a conclusão do artigo).",
+      "wrong_feedback": {
+        "which": "'Which' não substitui 'Its' antes de 'conclusion'.",
+        "that": "'That' não tem valor possessivo.",
+        "where": "Refere-se à conclusão *do* artigo ('whose'), não a um local."
+      }
+    },
+    {
+      "id": 89,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The teacher praised the boy. His essay got the highest grade.",
+      "sentence": "The teacher praised the boy ___ essay got the highest grade.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      "tip": "Posse (substitui 'His': a redação do garoto).",
+      "wrong_feedback": {
+        "who": "Logo após vem 'essay' ('His essay'), exigindo 'whose'.",
+        "whom": "'Whom' não substitui 'His'.",
+        "which": "'Which' não é usado para pessoas."
+      }
+    },
+    {
+      "id": 90,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Dusk is the hour. The street lights turn on at that hour.",
+      "sentence": "Dusk is the hour ___ the street lights turn on.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "why"
+      ],
+      "tip": "Hora/tempo (substitui 'at that hour').",
+      "wrong_feedback": {
+        "where": "'Hour' indica tempo, não lugar.",
+        "which": "Sem 'at' escrito na frase, usa-se 'when' (ou 'that').",
+        "why": "'Why' indica motivo."
+      }
+    },
+    {
+      "id": 91,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "We visited a castle. Its towers overlook the valley.",
+      "sentence": "We visited a castle ___ towers overlook the valley.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "where",
+        "whose",
+        "which",
+        "that"
+      ],
+      "tip": "Posse (substitui 'Its': as torres pertencem ao castelo).",
+      "wrong_feedback": {
+        "where": "Embora 'castle' seja lugar, 'towers' é substantivo possuído ('Its towers' = 'whose').",
+        "which": "'Which' não substitui 'Its'.",
+        "that": "'That' não indica posse."
+      }
+    },
+    {
+      "id": 92,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The coach spoke to the player. Her ankle was swollen.",
+      "sentence": "The coach spoke to the player ___ ankle was swollen.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "tip": "Posse/parte do corpo (substitui 'Her': o tornozelo da jogadora).",
+      "wrong_feedback": {
+        "who": "Substitui 'Her' antes de 'ankle', exigindo 'whose'.",
+        "whom": "'Whom' não substitui 'Her'.",
+        "which": "'Which' não é usado para pessoas."
+      }
+    },
+    {
+      "id": 93,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Do you know the reason? The flight was delayed for that reason.",
+      "sentence": "Do you know the reason ___ the flight was delayed?",
+      "accepted": [
+        "why",
+        "that"
+      ],
+      "options": [
+        "which",
+        "why",
+        "where",
+        "when"
+      ],
+      "tip": "Motivo após 'the reason'.",
+      "wrong_feedback": {
+        "which": "Após 'the reason' sem preposição, usa-se 'why' ou 'that'.",
+        "where": "'Reason' não é lugar.",
+        "when": "'Reason' pede motivo, não tempo."
+      }
+    },
+    {
+      "id": 94,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "They bought an apartment. Its balcony faces the ocean.",
+      "sentence": "They bought an apartment ___ balcony faces the ocean.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "where",
+        "which",
+        "whose",
+        "that"
+      ],
+      "tip": "Posse (substitui 'Its': a varanda do apartamento).",
+      "wrong_feedback": {
+        "where": "Fala-se da varanda *do* apartamento ('Its balcony' = 'whose'), não de uma ação lá dentro.",
+        "which": "'Which' não substitui 'Its'.",
+        "that": "'That' não tem valor possessivo."
+      }
+    },
+    {
+      "id": 95,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "That is the square. Musicians gather there on weekends.",
+      "sentence": "That is the square ___ musicians gather on weekends.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "which",
+        "where",
+        "whose",
+        "when"
+      ],
+      "tip": "Lugar onde os músicos se reúnem (substitui 'there').",
+      "wrong_feedback": {
+        "which": "Eles se reúnem *na* praça ('there'), exigindo 'where' (sem 'in/at').",
+        "whose": "'Whose' exige um substantivo possuído, mas 'musicians' é sujeito.",
+        "when": "'Square' (praça) é lugar, não tempo."
+      }
+    },
+    {
+      "id": 96,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The journalist interviewed a scientist. His discovery changed medicine.",
+      "sentence": "The journalist interviewed a scientist ___ discovery changed medicine.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      "tip": "Posse (substitui 'His': a descoberta do cientista).",
+      "wrong_feedback": {
+        "who": "Logo após vem 'discovery' ('His discovery'), exigindo 'whose'.",
+        "whom": "'Whom' não substitui 'His'.",
+        "which": "'Which' não é usado para pessoas."
+      }
+    },
+    {
+      "id": 97,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "She gave a good reason. She declined the offer for that reason.",
+      "sentence": "She gave a good reason ___ she declined the offer.",
+      "accepted": [
+        "why",
+        "that"
+      ],
+      "options": [
+        "why",
+        "which",
+        "where",
+        "whose"
+      ],
+      "tip": "Motivo ligado a 'reason'.",
+      "wrong_feedback": {
+        "which": "Sem preposição antes, 'reason' pede 'why' ou 'that'.",
+        "where": "'Reason' não é lugar.",
+        "whose": "'Whose' expressa posse."
+      }
+    },
+    {
+      "id": 98,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "He drives a vintage car. Its engine still sounds smooth.",
+      "sentence": "He drives a vintage car ___ engine still sounds smooth.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "which",
+        "whose",
+        "that",
+        "where"
+      ],
+      "tip": "Posse de objeto (substitui 'Its': o motor do carro).",
+      "wrong_feedback": {
+        "which": "'Which' não substitui 'Its' antes de 'engine'.",
+        "that": "'That' não indica posse.",
+        "where": "Trata-se do motor *do* carro ('whose'), não de um local."
+      }
+    },
+    {
+      "id": 99,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "possessive",
+      "source_sentences": "The manager congratulated the team. Their sales broke records.",
+      "sentence": "The manager congratulated the team ___ sales broke records.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "tip": "Posse (substitui 'Their': as vendas da equipe).",
+      "wrong_feedback": {
+        "who": "Substitui 'Their' antes de 'sales', exigindo 'whose'.",
+        "whom": "'Whom' não substitui 'Their'.",
+        "which": "'Which' não expressa posse."
+      }
+    },
+    {
+      "id": 100,
+      "level": 2,
+      "clause_type": "defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Spring is the time. Flowers bloom everywhere at that time.",
+      "sentence": "Spring is the time ___ flowers bloom everywhere.",
+      "accepted": [
+        "when",
+        "that"
+      ],
+      "options": [
+        "where",
+        "when",
+        "which",
+        "whose"
+      ],
+      "tip": "Referência temporal (substitui 'at that time').",
+      "wrong_feedback": {
+        "where": "'Time' indica tempo, não lugar.",
+        "which": "Sem preposição escrita na frase, usa-se 'when' (ou 'that').",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 101,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "subject",
+      "source_sentences": "My car still runs great. It is ten years old.",
+      "sentence": "My car, ___ is ten years old, still runs great.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "who",
+        "whose"
+      ],
+      "tip": "Entre vírgulas (informação extra), não se usa 'that'.",
+      "wrong_feedback": {
+        "that": "Regra rígida: 'that' é proibido em orações explicativas (após vírgula).",
+        "who": "'Who' é exclusivo para pessoas, não carros.",
+        "whose": "'Whose' exige um substantivo logo após, não o verbo 'is'."
+      }
+    },
+    {
+      "id": 102,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 104,
+      "source_sentences": "The person is the manager. You spoke to him.",
+      "sentence": "The person to ___ you spoke is the manager.",
+      "accepted": [
+        "whom"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "that",
+        "whose"
+      ],
+      "tip": "Preposição ('to') antes da lacuna + pessoa ('him') = exige 'whom'.",
+      "wrong_feedback": {
+        "who": "Logo após uma preposição ('to'), o inglês exige 'whom' em vez de 'who'.",
+        "that": "'That' nunca pode vir imediatamente após uma preposição ('to').",
+        "whose": "'Whose' indica posse, mas aqui 'to' liga o verbo 'spoke' à pessoa."
+      }
+    },
+    {
+      "id": 103,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The tool is free. I work with it.",
+      "sentence": "The tool with ___ I work is free.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "who",
+        "what"
+      ],
+      "tip": "Preposição ('with') antes da lacuna + coisa ('it') = exige 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido logo após uma preposição ('with').",
+        "who": "'Who' se refere apenas a pessoas, não ferramentas ('tool').",
+        "what": "'What' não é usado quando o substantivo ('the tool') já está na frase."
+      }
+    },
+    {
+      "id": 104,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 102,
+      "source_sentences": "The person is the manager. You spoke to him.",
+      "sentence": "The person ___ you spoke to is the manager.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "A preposição ('to') foi para o final, liberando 'who' ou 'that'.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('the person').",
+        "whose": "'Whose' indica posse, o que não ocorre antes do sujeito 'you'.",
+        "where": "'Where' indica lugar, não pessoa."
+      }
+    },
+    {
+      "id": 105,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The house is small. I live in it.",
+      "sentence": "The house in ___ I live is small.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "where",
+        "which",
+        "that",
+        "whose"
+      ],
+      "tip": "Como a preposição ('in') já está na frase, usa-se 'which' ('in which' = 'where').",
+      "wrong_feedback": {
+        "where": "Armadilha clássica: 'where' já inclui o 'in'. Como 'in' está escrito antes da lacuna, use 'which'.",
+        "that": "'That' não pode aparecer imediatamente após a preposição 'in'.",
+        "whose": "'Whose' indica posse, mas aqui 'in' pede o objeto 'which'."
+      }
+    },
+    {
+      "id": 106,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "subject",
+      "source_sentences": "My sister lives in London. She is a doctor.",
+      "sentence": "My sister, ___ is a doctor, lives in London.",
+      "accepted": [
+        "who"
+      ],
+      "options": [
+        "who",
+        "that",
+        "which",
+        "whom"
+      ],
+      "tip": "Entre vírgulas com pessoa, usa-se apenas 'who' (nunca 'that').",
+      "wrong_feedback": {
+        "that": "'That' é proibido em orações explicativas entre vírgulas.",
+        "which": "'Which' não é usado para pessoas ('My sister').",
+        "whom": "'Whom' não atua como sujeito do verbo 'is'."
+      }
+    },
+    {
+      "id": 107,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The project succeeded. We invested a lot of time in it.",
+      "sentence": "The project in ___ we invested a lot of time succeeded.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "where",
+        "who"
+      ],
+      "tip": "Preposição ('in') antes da lacuna + coisa ('it') = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' nunca vem logo após preposição ('in').",
+        "where": "Como 'in' já está na frase (e 'project' é abstrato), usa-se 'which'.",
+        "who": "'Who' é exclusivo para pessoas."
+      }
+    },
+    {
+      "id": 108,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The client replied quickly. I sent the email to her.",
+      "sentence": "The client to ___ I sent the email replied quickly.",
+      "accepted": [
+        "whom"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "that",
+        "whose"
+      ],
+      "tip": "Preposição ('to') imediatamente antes + pessoa ('her') = 'whom'.",
+      "wrong_feedback": {
+        "who": "Após a preposição 'to', a norma exige 'whom', não 'who'.",
+        "that": "'That' não pode seguir uma preposição.",
+        "whose": "'Whose' exige um substantivo possuído logo depois, não o pronome 'I'."
+      }
+    },
+    {
+      "id": 109,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "São Paulo is huge. Over 12 million people live there.",
+      "sentence": "São Paulo, ___ over 12 million people live, is huge.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "where",
+        "that",
+        "which",
+        "when"
+      ],
+      "tip": "Lugar entre vírgulas sem preposição sobrando = 'where'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgula.",
+        "which": "Como não há 'in' antes da lacuna nem no fim, o lugar onde vivem pede 'where'.",
+        "when": "'São Paulo' é lugar, não tempo."
+      }
+    },
+    {
+      "id": 110,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 111,
+      "source_sentences": "The chair broke. He was sitting on it.",
+      "sentence": "The chair on ___ he was sitting broke.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "where",
+        "who"
+      ],
+      "tip": "Preposição ('on') antes da lacuna + objeto = 'which'.",
+      "wrong_feedback": {
+        "that": "A preposição 'on' imediatamente antes impede o uso de 'that'.",
+        "where": "Como 'on' já está presente na frase, usa-se 'which'.",
+        "who": "'Who' refere-se apenas a pessoas."
+      }
+    },
+    {
+      "id": 111,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 110,
+      "source_sentences": "The chair broke. He was sitting on it.",
+      "sentence": "The chair ___ he was sitting on broke.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "that",
+        "where",
+        "who",
+        "whose"
+      ],
+      "tip": "Com a preposição ('on') no final, 'that' e 'which' são aceitos.",
+      "wrong_feedback": {
+        "where": "Como a preposição 'on' já está no final da frase, 'where' fica redundante.",
+        "who": "'Who' não se aplica a objetos ('chair').",
+        "whose": "'Whose' indica posse, sem relação aqui."
+      }
+    },
+    {
+      "id": 112,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "possessive",
+      "source_sentences": "Mr. Silva retired yesterday. His office is on the third floor.",
+      "sentence": "Mr. Silva, ___ office is on the third floor, retired yesterday.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "tip": "Posse ('His office') em oração explicativa entre vírgulas = 'whose'.",
+      "wrong_feedback": {
+        "who": "Há posse ('His office') logo após a lacuna, exigindo 'whose'.",
+        "whom": "'Whom' não indica posse.",
+        "which": "'Which' não é usado para pessoas nem posse."
+      }
+    },
+    {
+      "id": 113,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The topic is complex. They are arguing about it.",
+      "sentence": "The topic about ___ they are arguing is complex.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "tip": "Preposição ('about') antes da lacuna + coisa ('it') = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' não pode vir logo após a preposição 'about'.",
+        "what": "'What' não é usado quando já existe um antecedente ('The topic').",
+        "who": "'Who' se refere a pessoas."
+      }
+    },
+    {
+      "id": 114,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 115,
+      "source_sentences": "The colleagues are helpful. I work with them.",
+      "sentence": "The colleagues with ___ I work are helpful.",
+      "accepted": [
+        "whom"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "that",
+        "which"
+      ],
+      "tip": "Preposição ('with') antes da lacuna + pessoas ('them') = 'whom'.",
+      "wrong_feedback": {
+        "who": "Imediatamente após a preposição 'with', usa-se 'whom', não 'who'.",
+        "that": "'That' é proibido após preposições ('with').",
+        "which": "'Which' é para coisas, não colegas ('colleagues')."
+      }
+    },
+    {
+      "id": 115,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 114,
+      "source_sentences": "The colleagues are helpful. I work with them.",
+      "sentence": "The colleagues ___ I work with are helpful.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Preposição ('with') no final libera 'who' ou 'that'.",
+      "wrong_feedback": {
+        "which": "'Which' não se refere a pessoas ('colleagues').",
+        "whose": "'Whose' indica posse, mas aqui 'I' é o sujeito.",
+        "where": "'Where' indica lugar."
+      }
+    },
+    {
+      "id": 116,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "subject",
+      "source_sentences": "The Eiffel Tower is in Paris. It was built in 1889.",
+      "sentence": "The Eiffel Tower, ___ was built in 1889, is in Paris.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "where",
+        "who"
+      ],
+      "tip": "Informação extra entre vírgulas sobre monumento = 'which' (nunca 'that').",
+      "wrong_feedback": {
+        "that": "'That' é proibido em orações entre vírgulas.",
+        "where": "A torre é o sujeito que foi construído ('was built'), não um local onde algo ocorreu.",
+        "who": "'Who' é exclusivo para pessoas."
+      }
+    },
+    {
+      "id": 117,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "That was the day. Our flight departed on that day.",
+      "sentence": "That was the day on ___ our flight departed.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "when",
+        "which",
+        "that",
+        "where"
+      ],
+      "tip": "Com a preposição ('on') presente, usa-se 'which' ('on which' = 'when').",
+      "wrong_feedback": {
+        "when": "Como a preposição 'on' já está antes da lacuna, 'when' seria redundante; usa-se 'which'.",
+        "that": "'That' não pode vir logo após a preposição 'on'.",
+        "where": "'Day' é tempo, não lugar."
+      }
+    },
+    {
+      "id": 118,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The candidate was hired. The committee spoke highly of her.",
+      "sentence": "The candidate of ___ the committee spoke highly was hired.",
+      "accepted": [
+        "whom"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "that",
+        "whose"
+      ],
+      "tip": "Preposição ('of') antes da lacuna + pessoa ('her') = 'whom'.",
+      "wrong_feedback": {
+        "who": "Logo após a preposição 'of', o correto é 'whom'.",
+        "that": "'That' nunca segue uma preposição.",
+        "whose": "'Whose' exige um substantivo possuído depois, não 'the committee'."
+      }
+    },
+    {
+      "id": 119,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The box was heavy. She kept old photos in it.",
+      "sentence": "The box in ___ she kept old photos was heavy.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "where",
+        "which",
+        "that",
+        "whose"
+      ],
+      "tip": "A preposição ('in') impede 'where' e 'that', exigindo 'which'.",
+      "wrong_feedback": {
+        "where": "Como 'in' já está escrito antes da lacuna, usa-se 'which' (pois 'in which' = 'where').",
+        "that": "'That' não pode vir após a preposição 'in'.",
+        "whose": "'Whose' indica posse, sem relação aqui."
+      }
+    },
+    {
+      "id": 120,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "subject",
+      "source_sentences": "My grandfather loves fishing. He is 82 years old.",
+      "sentence": "My grandfather, ___ is 82 years old, loves fishing.",
+      "accepted": [
+        "who"
+      ],
+      "options": [
+        "who",
+        "that",
+        "whom",
+        "which"
+      ],
+      "tip": "Pessoa como sujeito entre vírgulas = 'who'.",
+      "wrong_feedback": {
+        "that": "Orações entre vírgulas nunca aceitam 'that'.",
+        "whom": "'Whom' não funciona como sujeito do verbo 'is'.",
+        "which": "'Which' não é usado para pessoas."
+      }
+    },
+    {
+      "id": 121,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The company went bankrupt. He had worked for it for ten years.",
+      "sentence": "The company for ___ he had worked for ten years went bankrupt.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "whom",
+        "where"
+      ],
+      "tip": "Preposição ('for') antes da lacuna + empresa/coisa ('it') = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido imediatamente após a preposição 'for'.",
+        "whom": "Empresas são tratadas como entidades/coisas ('which'), não pessoas ('whom').",
+        "where": "Como a preposição 'for' está presente, usa-se 'which'."
+      }
+    },
+    {
+      "id": 122,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 123,
+      "source_sentences": "The friend is moving away. I rely on him.",
+      "sentence": "The friend on ___ I rely is moving away.",
+      "accepted": [
+        "whom"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "that",
+        "whose"
+      ],
+      "tip": "Preposição ('on') antes + pessoa ('him') = 'whom'.",
+      "wrong_feedback": {
+        "who": "Imediatamente após a preposição 'on', exige-se 'whom'.",
+        "that": "'That' não pode seguir a preposição 'on'.",
+        "whose": "'Whose' indica posse, mas aqui 'on' pertence ao verbo 'rely on'."
+      }
+    },
+    {
+      "id": 123,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 122,
+      "source_sentences": "The friend is moving away. I rely on him.",
+      "sentence": "The friend ___ I rely on is moving away.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Com 'on' no final da frase, 'who' ou 'that' funcionam perfeitamente.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('friend').",
+        "whose": "'Whose' indica posse, o que não ocorre aqui.",
+        "where": "'Where' indica lugar."
+      }
+    },
+    {
+      "id": 124,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "December is my favorite month. Everyone celebrates then.",
+      "sentence": "December, ___ everyone celebrates, is my favorite month.",
+      "accepted": [
+        "when"
+      ],
+      "options": [
+        "when",
+        "that",
+        "which",
+        "where"
+      ],
+      "tip": "Tempo entre vírgulas (explicativa) = 'when' (nunca 'that').",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgulas.",
+        "which": "Sem preposição ('in'), o mês em que celebram pede 'when'.",
+        "where": "'December' é tempo, não lugar."
+      }
+    },
+    {
+      "id": 125,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The ladder was unstable. He climbed up it.",
+      "sentence": "The ladder up ___ he climbed was unstable.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "where",
+        "who"
+      ],
+      "tip": "Preposição ('up') antes da lacuna + objeto = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' não pode vir logo após a preposição 'up'.",
+        "where": "Com 'up' já presente antes da lacuna, exige-se 'which'.",
+        "who": "'Who' se refere apenas a pessoas."
+      }
+    },
+    {
+      "id": 126,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "subject",
+      "source_sentences": "Tokyo is the capital of Japan. It has over 37 million residents.",
+      "sentence": "Tokyo, ___ has over 37 million residents, is the capital of Japan.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "where",
+        "who"
+      ],
+      "tip": "Cidade descrita entre vírgulas como sujeito de 'has' = 'which' (nunca 'that').",
+      "wrong_feedback": {
+        "that": "'That' é proibido em orações explicativas entre vírgulas.",
+        "where": "Tóquio é o sujeito que possui habitantes ('has'), não onde algo ocorre.",
+        "who": "'Who' é exclusivo para pessoas."
+      }
+    },
+    {
+      "id": 127,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 128,
+      "source_sentences": "The professor is retiring. You wrote a letter to her.",
+      "sentence": "The professor to ___ you wrote a letter is retiring.",
+      "accepted": [
+        "whom"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "that",
+        "whose"
+      ],
+      "tip": "Preposição ('to') antes da lacuna + pessoa ('her') = exige 'whom'.",
+      "wrong_feedback": {
+        "who": "Após a preposição 'to', o inglês formal exige 'whom'.",
+        "that": "'That' nunca vem logo após preposição ('to').",
+        "whose": "'Whose' indica posse, mas aqui 'to' liga 'wrote' à pessoa."
+      }
+    },
+    {
+      "id": 128,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 127,
+      "source_sentences": "The professor is retiring. You wrote a letter to her.",
+      "sentence": "The professor ___ you wrote a letter to is retiring.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Preposição ('to') no final da frase libera 'who' ou 'that'.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('professor').",
+        "whose": "'Whose' indica posse, sem sentido aqui.",
+        "where": "'Where' indica lugar."
+      }
+    },
+    {
+      "id": 129,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The software has a bug. Our team depends on it.",
+      "sentence": "The software on ___ our team depends has a bug.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "tip": "Preposição ('on') antes da lacuna + coisa ('it') = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido imediatamente após a preposição 'on'.",
+        "what": "'What' não é usado quando já existe um antecedente ('The software').",
+        "who": "'Who' se refere apenas a pessoas."
+      }
+    },
+    {
+      "id": 130,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "subject",
+      "source_sentences": "Dr. Mendes won an award. She discovered the vaccine.",
+      "sentence": "Dr. Mendes, ___ discovered the vaccine, won an award.",
+      "accepted": [
+        "who"
+      ],
+      "options": [
+        "who",
+        "that",
+        "whom",
+        "which"
+      ],
+      "tip": "Pessoa como sujeito entre vírgulas = 'who' (nunca 'that').",
+      "wrong_feedback": {
+        "that": "'That' não pode ser usado após vírgulas.",
+        "whom": "'Whom' não funciona como sujeito do verbo 'discovered'.",
+        "which": "'Which' não é usado para pessoas."
+      }
+    },
+    {
+      "id": 131,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The room was locked. They held the secret meeting in it.",
+      "sentence": "The room in ___ they held the secret meeting was locked.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "where",
+        "which",
+        "that",
+        "whose"
+      ],
+      "tip": "Como a preposição ('in') já está escrita antes, usa-se 'which' ('in which' = 'where').",
+      "wrong_feedback": {
+        "where": "Como 'in' já está presente na frase, 'where' seria redundante; use 'which'.",
+        "that": "'That' não pode seguir a preposição 'in'.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 132,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "possessive",
+      "source_sentences": "Mount Everest is in the Himalayas. Its peak is the highest on Earth.",
+      "sentence": "Mount Everest, ___ peak is the highest on Earth, is in the Himalayas.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "which",
+        "whose",
+        "that",
+        "where"
+      ],
+      "tip": "Posse ('Its peak') em oração entre vírgulas = 'whose'.",
+      "wrong_feedback": {
+        "which": "'Which' não substitui 'Its' antes do substantivo 'peak'.",
+        "that": "'That' é proibido entre vírgulas e não indica posse.",
+        "where": "Fala-se do pico *do* monte ('whose'), não de um local onde algo ocorre."
+      }
+    },
+    {
+      "id": 133,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 134,
+      "source_sentences": "The neighbor was grateful. We looked after his cat.",
+      "sentence": "The neighbor for ___ we cared was grateful.",
+      "accepted": [
+        "whom"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "that",
+        "whose"
+      ],
+      "tip": "Preposição ('for') antes da lacuna + pessoa = 'whom'.",
+      "wrong_feedback": {
+        "who": "Logo após a preposição 'for', exige-se 'whom'.",
+        "that": "'That' nunca vem imediatamente após preposição.",
+        "whose": "'Whose' exige um substantivo possuído logo depois, não o pronome 'we'."
+      }
+    },
+    {
+      "id": 134,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 133,
+      "source_sentences": "The neighbor was grateful. We cared for him.",
+      "sentence": "The neighbor ___ we cared for was grateful.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Com 'for' no final da frase, 'who' ou 'that' são aceitos.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('neighbor').",
+        "whose": "'Whose' indica posse, o que não ocorre aqui.",
+        "where": "'Where' indica lugar."
+      }
+    },
+    {
+      "id": 135,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "Kyoto is famous for its temples. We spent two weeks there.",
+      "sentence": "Kyoto, ___ we spent two weeks, is famous for its temples.",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "where",
+        "that",
+        "which",
+        "when"
+      ],
+      "tip": "Lugar entre vírgulas sem preposição sobrando = 'where'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgula.",
+        "which": "Sem 'in' na frase, o lugar onde passamos tempo pede 'where'.",
+        "when": "'Kyoto' é lugar, não tempo."
+      }
+    },
+    {
+      "id": 136,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The bank approved our loan. We applied to it last week.",
+      "sentence": "The bank to ___ we applied last week approved our loan.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "whom",
+        "where"
+      ],
+      "tip": "Preposição ('to') antes da lacuna + instituição/coisa ('it') = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' não pode vir logo após a preposição 'to'.",
+        "whom": "Instituições/empresas usam 'which', não 'whom'.",
+        "where": "Como a preposição 'to' já está antes da lacuna, usa-se 'which'."
+      }
+    },
+    {
+      "id": 137,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The bridge collapsed. Heavy trucks drove over it daily.",
+      "sentence": "The bridge over ___ heavy trucks drove daily collapsed.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "where",
+        "who"
+      ],
+      "tip": "Preposição ('over') antes da lacuna + objeto = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido imediatamente após preposições ('over').",
+        "where": "Com 'over' já presente antes da lacuna, exige-se 'which'.",
+        "who": "'Who' se refere apenas a pessoas."
+      }
+    },
+    {
+      "id": 138,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "subject",
+      "source_sentences": "My laptop crashed during the presentation. It is brand new.",
+      "sentence": "My laptop, ___ is brand new, crashed during the presentation.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "who",
+        "whose"
+      ],
+      "tip": "Objeto entre vírgulas (oração explicativa) = 'which' (nunca 'that').",
+      "wrong_feedback": {
+        "that": "'That' é proibido em orações entre vírgulas.",
+        "who": "'Who' é exclusivo para pessoas.",
+        "whose": "'Whose' exige um substantivo possuído depois, não o verbo 'is'."
+      }
+    },
+    {
+      "id": 139,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The year was 1969. Humans first walked on the Moon in that year.",
+      "sentence": "The year in ___ humans first walked on the Moon was 1969.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "when",
+        "which",
+        "that",
+        "where"
+      ],
+      "tip": "Com a preposição ('in') presente, usa-se 'which' ('in which' = 'when').",
+      "wrong_feedback": {
+        "when": "Como 'in' já está escrito antes da lacuna, 'when' seria redundante; use 'which'.",
+        "that": "'That' não pode vir após a preposição 'in'.",
+        "where": "'Year' é tempo, não lugar."
+      }
+    },
+    {
+      "id": 140,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 141,
+      "source_sentences": "The mentor gave great advice. She studied under him.",
+      "sentence": "The mentor under ___ she studied gave great advice.",
+      "accepted": [
+        "whom"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "that",
+        "whose"
+      ],
+      "tip": "Preposição ('under') antes da lacuna + pessoa ('him') = 'whom'.",
+      "wrong_feedback": {
+        "who": "Após a preposição 'under', o correto é 'whom'.",
+        "that": "'That' nunca segue uma preposição.",
+        "whose": "'Whose' exige um substantivo possuído depois, não 'she'."
+      }
+    },
+    {
+      "id": 141,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "paired_with_id": 140,
+      "source_sentences": "The mentor gave great advice. She studied under him.",
+      "sentence": "The mentor ___ she studied under gave great advice.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "tip": "Com 'under' no final da frase, 'who' ou 'that' funcionam normalmente.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('mentor').",
+        "whose": "'Whose' indica posse.",
+        "where": "'Where' indica lugar."
+      }
+    },
+    {
+      "id": 142,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "object",
+      "source_sentences": "This novel is a masterpiece. I read it three times.",
+      "sentence": "This novel, ___ I read three times, is a masterpiece.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "tip": "Entre vírgulas, mesmo como objeto, não se usa 'that' nem se omite — usa-se 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido em orações explicativas entre vírgulas.",
+        "what": "'What' não é usado após antecedente ('This novel').",
+        "who": "'Who' se refere apenas a pessoas."
+      }
+    },
+    {
+      "id": 143,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The knife was dull. He cut the bread with it.",
+      "sentence": "The knife with ___ he cut the bread was dull.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "who",
+        "whose"
+      ],
+      "tip": "Preposição ('with') antes da lacuna + objeto = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' não pode vir logo após a preposição 'with'.",
+        "who": "'Who' é restrito a pessoas.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 144,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "adverbial",
+      "source_sentences": "2014 was unforgettable. We traveled across Europe then.",
+      "sentence": "2014, ___ we traveled across Europe, was unforgettable.",
+      "accepted": [
+        "when"
+      ],
+      "options": [
+        "when",
+        "that",
+        "which",
+        "where"
+      ],
+      "tip": "Ano/tempo entre vírgulas = 'when' (nunca 'that').",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgulas.",
+        "which": "Sem preposição ('in'), a referência de tempo pede 'when'.",
+        "where": "2014 é tempo, não lugar."
+      }
+    },
+    {
+      "id": 145,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The cave was dark. The explorers crawled into it.",
+      "sentence": "The cave into ___ the explorers crawled was dark.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "where",
+        "which",
+        "that",
+        "whose"
+      ],
+      "tip": "Como a preposição ('into') já está na frase, usa-se 'which'.",
+      "wrong_feedback": {
+        "where": "A preposição 'into' já está escrita antes da lacuna, exigindo 'which'.",
+        "that": "'That' não pode seguir a preposição 'into'.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 146,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "possessive",
+      "source_sentences": "Laura got promoted. Her dedication inspired the whole office.",
+      "sentence": "Laura, ___ dedication inspired the whole office, got promoted.",
+      "accepted": [
+        "whose"
+      ],
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "tip": "Posse ('Her dedication') entre vírgulas = 'whose'.",
+      "wrong_feedback": {
+        "who": "Logo após vem 'dedication' ('Her dedication'), exigindo 'whose'.",
+        "whom": "'Whom' não substitui 'Her'.",
+        "which": "'Which' não é usado para pessoas."
+      }
+    },
+    {
+      "id": 147,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The goal was achieved. Everyone had been striving toward it.",
+      "sentence": "The goal toward ___ everyone had been striving was achieved.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "tip": "Preposição ('toward') antes da lacuna + coisa ('it') = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido imediatamente após preposições ('toward').",
+        "what": "'What' não é usado quando há antecedente ('The goal').",
+        "who": "'Who' se refere apenas a pessoas."
+      }
+    },
+    {
+      "id": 148,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "object",
+      "source_sentences": "Professor Almeida retired. Everyone admired him.",
+      "sentence": "Professor Almeida, ___ everyone admired, retired.",
+      "accepted": [
+        "who",
+        "whom"
+      ],
+      "options": [
+        "that",
+        "whom",
+        "which",
+        "whose"
+      ],
+      "tip": "Pessoa como objeto entre vírgulas: usa-se 'whom' ou 'who' (nunca 'that').",
+      "wrong_feedback": {
+        "that": "'That' é proibido em orações explicativas entre vírgulas.",
+        "which": "'Which' não se refere a pessoas.",
+        "whose": "'Whose' exige um substantivo possuído depois, não 'everyone'."
+      }
+    },
+    {
+      "id": 149,
+      "level": 3,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The drawer was jammed. I kept my passport in it.",
+      "sentence": "The drawer in ___ I kept my passport was jammed.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "where",
+        "which",
+        "that",
+        "whose"
+      ],
+      "tip": "A preposição ('in') antes da lacuna exige 'which' em vez de 'where' ou 'that'.",
+      "wrong_feedback": {
+        "where": "Como 'in' já está na frase, 'where' fica redundante; use 'which'.",
+        "that": "'That' não pode vir após a preposição 'in'.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 150,
+      "level": 3,
+      "clause_type": "non-defining",
+      "grammar_role": "subject",
+      "source_sentences": "The Amazon River is vast. It flows through South America.",
+      "sentence": "The Amazon River, ___ flows through South America, is vast.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "where",
+        "who"
+      ],
+      "tip": "Entidade geográfica/coisa entre vírgulas como sujeito = 'which' (nunca 'that').",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgulas.",
+        "where": "O rio é o sujeito que flui ('flows'), não onde algo ocorre.",
+        "who": "'Who' é exclusivo para pessoas."
+      }
+    },
+    {
+      "id": 151,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The book is amazing. I bought it yesterday.",
+      "sentence": "The book ___ I bought yesterday is amazing.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Como há outro sujeito depois ('I') e 'it' era objeto, o pronome pode ser omitido.",
+      "wrong_feedback": {
+        "who": "'Who' é exclusivo para pessoas, não livros.",
+        "whose": "'Whose' indica posse, mas aqui 'I' é o sujeito de 'bought'.",
+        "where": "'Book' é objeto, não lugar; como há sujeito ('I'), o pronome pode ser omitido."
+      }
+    },
+    {
+      "id": 152,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "He passed the exam on his first try. That surprised everyone.",
+      "sentence": "He passed the exam on his first try, ___ surprised everyone.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "tip": "'Which' após vírgula retoma a ideia inteira da oração anterior (substitui 'That').",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgulas e não retoma orações inteiras.",
+        "what": "'What' não retoma uma oração anterior após vírgula; usa-se 'which'.",
+        "who": "O que surpreendeu foi o fato de ele passar, não uma pessoa."
+      }
+    },
+    {
+      "id": 153,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The woman is my aunt. You met her at the party.",
+      "sentence": "The woman ___ you met at the party is my aunt.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "whose",
+        "which",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Pronome atua como objeto ('her') seguido de sujeito ('you'): pode ser omitido.",
+      "wrong_feedback": {
+        "whose": "'Whose' exige um substantivo possuído logo depois, não o sujeito 'you'.",
+        "which": "'Which' não é usado para pessoas ('woman').",
+        "where": "'Where' indica lugar, não pessoa."
+      }
+    },
+    {
+      "id": 154,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "object",
+      "source_sentences": "I didn't understand the thing. You said it.",
+      "sentence": "I didn't understand ___ you said.",
+      "accepted": [
+        "what"
+      ],
+      "options": [
+        "what",
+        "which",
+        "that",
+        "who"
+      ],
+      "tip": "'What' significa 'o que' (the thing that) e dispensa antecedente antes da lacuna.",
+      "wrong_feedback": {
+        "which": "'Which' exige um substantivo antecedente (ex: 'the words which'), que não existe aqui.",
+        "that": "Sem um substantivo antes da lacuna (como 'everything' ou 'the thing'), usa-se 'what'.",
+        "who": "Refere-se ao conteúdo dito ('o que'), não a uma pessoa."
+      }
+    },
+    {
+      "id": 155,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The coffee is cold. You made it an hour ago.",
+      "sentence": "The coffee ___ you made an hour ago is cold.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('it') + novo sujeito ('you') = omissão permitida.",
+      "wrong_feedback": {
+        "who": "'Who' se refere apenas a pessoas.",
+        "whose": "'Whose' indica posse, sem relação aqui.",
+        "where": "'Coffee' é uma bebida/objeto, não um lugar."
+      }
+    },
+    {
+      "id": 156,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "subject",
+      "source_sentences": "The thing happened yesterday. It was completely unexpected.",
+      "sentence": "___ happened yesterday was completely unexpected.",
+      "accepted": [
+        "what"
+      ],
+      "options": [
+        "what",
+        "which",
+        "that",
+        "where"
+      ],
+      "tip": "No início da frase significando 'aquilo que / o que', usa-se 'what' (sem antecedente).",
+      "wrong_feedback": {
+        "which": "'Which' não inicia uma oração nominal sem antecedente para significar 'o que'.",
+        "that": "Como relativo sem antecedente para significar 'o que', usa-se 'what'.",
+        "where": "'Where' indica lugar, não o evento ocorrido."
+      }
+    },
+    {
+      "id": 157,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "It rained all weekend. That ruined our camping trip.",
+      "sentence": "It rained all weekend, ___ ruined our camping trip.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "what",
+        "when"
+      ],
+      "tip": "Apenas 'which' (com vírgula) pode se referir à situação inteira anterior.",
+      "wrong_feedback": {
+        "that": "'That' nunca é usado após vírgula.",
+        "what": "'What' não retoma a oração inteira anterior após vírgula; use 'which'.",
+        "when": "Aqui o sujeito de 'ruined' é o fato de ter chovido ('which'), não tempo."
+      }
+    },
+    {
+      "id": 158,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The email was important. I accidentally deleted it.",
+      "sentence": "The email ___ I accidentally deleted was important.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('it') seguido do sujeito ('I'): pronome relativo opcional.",
+      "wrong_feedback": {
+        "who": "'Who' é exclusivo para pessoas.",
+        "whose": "'Whose' expressa posse.",
+        "where": "'Email' é um objeto/mensagem, não um lugar."
+      }
+    },
+    {
+      "id": 159,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "object",
+      "source_sentences": "Show me the things. You bought them at the store.",
+      "sentence": "Show me ___ you bought at the store.",
+      "accepted": [
+        "what"
+      ],
+      "options": [
+        "what",
+        "which",
+        "that",
+        "whose"
+      ],
+      "tip": "Sem substantivo antes da lacuna, 'what' assume o sentido de 'o que'.",
+      "wrong_feedback": {
+        "which": "Falta um substantivo antecedente (ex: 'the items') para usar 'which'.",
+        "that": "Sem antecedente explícito, 'o que' em inglês é 'what', não 'that'.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 160,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "They forgot to lock the door. That was very careless.",
+      "sentence": "They forgot to lock the door, ___ was very careless.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "which",
+        "that",
+        "what",
+        "who"
+      ],
+      "tip": "Retoma toda a oração anterior após vírgula = 'which'.",
+      "wrong_feedback": {
+        "that": "Proibido após vírgulas.",
+        "what": "'What' não retoma orações inteiras após vírgula.",
+        "who": "Refere-se ao ato de esquecer ('which'), não a uma pessoa."
+      }
+    },
+    {
+      "id": 161,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The cake tastes delicious. My grandmother baked it.",
+      "sentence": "The cake ___ my grandmother baked tastes delicious.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('it') + sujeito ('my grandmother'): omissão do pronome válida.",
+      "wrong_feedback": {
+        "who": "'Who' refere-se a pessoas, não ao bolo.",
+        "whose": "'Whose' indica posse, mas aqui 'my grandmother' é o sujeito.",
+        "where": "'Cake' é objeto, não lugar."
+      }
+    },
+    {
+      "id": 162,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The songs were recorded in 1995. You are listening to them.",
+      "sentence": "The songs ___ you are listening to were recorded in 1995.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "where",
+        "whose",
+        "(nenhum)"
+      ],
+      "tip": "Preposição no final + sujeito ('you') logo após a lacuna = permite omissão.",
+      "wrong_feedback": {
+        "who": "'Who' não é usado para músicas ('songs').",
+        "where": "'Songs' são coisas, não lugares.",
+        "whose": "'Whose' expressa posse."
+      }
+    },
+    {
+      "id": 163,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "object",
+      "source_sentences": "Everything you need is here. That is the exact thing.",
+      "sentence": "This is exactly ___ we needed to solve the issue.",
+      "accepted": [
+        "what"
+      ],
+      "options": [
+        "what",
+        "which",
+        "that",
+        "why"
+      ],
+      "tip": "'Exactly what' = 'exatamente o que' (sem substantivo antecedente).",
+      "wrong_feedback": {
+        "which": "Não há substantivo antes de 'what' para 'which' retomar.",
+        "that": "Sem antecedente nominal, usa-se 'what' para expressar 'o que'.",
+        "why": "'Why' indica motivo, não o objeto necessário ('needed')."
+      }
+    },
+    {
+      "id": 164,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The doctor wasn't available. I wanted to see her.",
+      "sentence": "The doctor ___ I wanted to see wasn't available.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "which",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('her') + novo sujeito ('I') = pronome pode ser omitido.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('doctor').",
+        "whose": "'Whose' exige um substantivo possuído logo depois.",
+        "where": "'Doctor' é uma pessoa, não um lugar."
+      }
+    },
+    {
+      "id": 165,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The flight was delayed. We were waiting for it.",
+      "sentence": "The flight ___ we were waiting for was delayed.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "where",
+        "whose",
+        "(nenhum)"
+      ],
+      "tip": "Preposição ('for') no fim + sujeito ('we') = aceita omissão.",
+      "wrong_feedback": {
+        "who": "'Who' é exclusivo para pessoas.",
+        "where": "'Flight' é um evento/coisa, não lugar.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 166,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "The company closed its doors. That left many people unemployed.",
+      "sentence": "The company closed its doors, ___ left many people unemployed.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "which",
+        "that",
+        "what",
+        "who"
+      ],
+      "tip": "Retoma o evento inteiro anterior após vírgula = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' não pode ser usado após vírgulas.",
+        "what": "'What' não retoma a oração inteira anterior.",
+        "who": "Refere-se ao fechamento da empresa ('which'), não a uma pessoa."
+      }
+    },
+    {
+      "id": 167,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "subject",
+      "source_sentences": "Any person finishes first. That person will get a bonus.",
+      "sentence": "___ finishes first will get a bonus.",
+      "accepted": [
+        "whoever"
+      ],
+      "options": [
+        "whoever",
+        "whomever",
+        "which",
+        "whose"
+      ],
+      "tip": "'Whoever' ('quem quer que') funciona como sujeito da ação ('finishes') sem antecedente.",
+      "wrong_feedback": {
+        "whomever": "Como o pronome é o sujeito do verbo 'finishes', usa-se 'whoever', não 'whomever'.",
+        "which": "'Which' não se refere a pessoas.",
+        "whose": "'Whose' exige um substantivo logo após, não um verbo ('finishes')."
+      }
+    },
+    {
+      "id": 168,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The house is empty now. They used to live in it.",
+      "sentence": "The house ___ they used to live in is empty now.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "where",
+        "who",
+        "whose",
+        "(nenhum)"
+      ],
+      "tip": "Como há 'in' no final, não se usa 'where'; com sujeito ('they'), pode omitir.",
+      "wrong_feedback": {
+        "where": "A preposição 'in' já está no final da frase, tornando 'where' redundante.",
+        "who": "'Who' refere-se a pessoas, não casas.",
+        "whose": "'Whose' expressa posse."
+      }
+    },
+    {
+      "id": 169,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "object",
+      "source_sentences": "Please pay attention to the words. She is saying them.",
+      "sentence": "Please pay attention to ___ she is saying.",
+      "accepted": [
+        "what"
+      ],
+      "options": [
+        "what",
+        "which",
+        "that",
+        "who"
+      ],
+      "tip": "Após preposição ('to') sem substantivo antecedente, 'o que' é traduzido por 'what'.",
+      "wrong_feedback": {
+        "which": "Não há substantivo antes da lacuna para 'which' retomar.",
+        "that": "'That' não pode vir após preposição nem significa 'o que' sem antecedente.",
+        "who": "O foco é o conteúdo falado ('o que'), não a pessoa."
+      }
+    },
+    {
+      "id": 170,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The shoes hurt my feet. I wore them yesterday.",
+      "sentence": "The shoes ___ I wore yesterday hurt my feet.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('them') + sujeito ('I'): pronome relativo pode ser omitido.",
+      "wrong_feedback": {
+        "who": "'Who' é exclusivo para pessoas.",
+        "whose": "'Whose' indica posse.",
+        "where": "'Shoes' são objetos, não lugares."
+      }
+    },
+    {
+      "id": 171,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The teacher is retiring next month. All the students respect him.",
+      "sentence": "The teacher ___ all the students respect is retiring next month.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "which",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('him') seguido de outro sujeito ('all the students') = permite omissão.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('teacher').",
+        "whose": "'Whose' indica posse, mas aqui 'all the students' é o sujeito.",
+        "where": "'Teacher' é uma pessoa, não um lugar."
+      }
+    },
+    {
+      "id": 172,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "He never replies to messages. That annoys his friends.",
+      "sentence": "He never replies to messages, ___ annoys his friends.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "which",
+        "that",
+        "what",
+        "who"
+      ],
+      "tip": "Retoma todo o comportamento descrito antes da vírgula = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgula.",
+        "what": "'What' não retoma uma oração inteira anterior.",
+        "who": "O que irrita é a atitude inteira ('which'), não uma pessoa."
+      }
+    },
+    {
+      "id": 173,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The money has already been spent. He earned it last week.",
+      "sentence": "The money ___ he earned last week has already been spent.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('it') + sujeito ('he'): o pronome relativo é opcional.",
+      "wrong_feedback": {
+        "who": "'Who' refere-se apenas a pessoas.",
+        "whose": "'Whose' indica posse.",
+        "where": "'Money' é substantivo incontável/coisa, não lugar."
+      }
+    },
+    {
+      "id": 174,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The hotel was fully booked. We called it earlier.",
+      "sentence": "The hotel ___ we called earlier was fully booked.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "where",
+        "who",
+        "whose",
+        "(nenhum)"
+      ],
+      "tip": "Verbo transitivo ('called it', sem 'in/at') + sujeito ('we') = permite omissão.",
+      "wrong_feedback": {
+        "where": "Armadilha: nós ligamos *para* o hotel ('called it', objeto direto), não fizemos uma ação *dentro* dele.",
+        "who": "'Who' não é usado para hotéis.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 175,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "The team won the championship. That was a historic achievement.",
+      "sentence": "The team won the championship, ___ was a historic achievement.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "what",
+        "where"
+      ],
+      "tip": "Retoma a conquista inteira da oração anterior após vírgula = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgulas.",
+        "what": "'What' não retoma a oração inteira anterior.",
+        "where": "Retoma o fato da vitória ('which'), não um local."
+      }
+    },
+    {
+      "id": 176,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The jacket fits perfectly. I ordered it online.",
+      "sentence": "The jacket ___ I ordered online fits perfectly.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('it') + sujeito ('I'): o pronome relativo pode ser omitido.",
+      "wrong_feedback": {
+        "who": "'Who' é exclusivo para pessoas.",
+        "whose": "'Whose' indica posse.",
+        "where": "'Jacket' é uma peça de roupa, não um lugar."
+      }
+    },
+    {
+      "id": 177,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "object",
+      "source_sentences": "Tell me the thing. You want to do it tomorrow.",
+      "sentence": "Tell me ___ you want to do tomorrow.",
+      "accepted": [
+        "what"
+      ],
+      "options": [
+        "what",
+        "which",
+        "that",
+        "who"
+      ],
+      "tip": "Sem substantivo antecedente, 'what' significa 'o que'.",
+      "wrong_feedback": {
+        "which": "Não há substantivo antes da lacuna para 'which' retomar.",
+        "that": "Sem antecedente explícito, 'o que' é traduzido por 'what'.",
+        "who": "Refere-se à ação/coisa desejada, não a uma pessoa."
+      }
+    },
+    {
+      "id": 178,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "She learned Portuguese in six months. That amazed her coworkers.",
+      "sentence": "She learned Portuguese in six months, ___ amazed her coworkers.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "tip": "'Which' após vírgula retoma o fato inteiro da oração anterior.",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgulas.",
+        "what": "'What' não retoma orações inteiras após vírgula.",
+        "who": "O que impressionou foi o feito inteiro ('which'), não uma pessoa."
+      }
+    },
+    {
+      "id": 179,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The candidate impressed the board. We interviewed her yesterday.",
+      "sentence": "The candidate ___ we interviewed yesterday impressed the board.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "which",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('her') seguido de sujeito ('we') = permite omissão do pronome.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('candidate').",
+        "whose": "'Whose' exige um substantivo possuído depois.",
+        "where": "'Candidate' é pessoa, não lugar."
+      }
+    },
+    {
+      "id": 180,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "subject",
+      "source_sentences": "The thing matters most. It is your health.",
+      "sentence": "___ matters most is your health.",
+      "accepted": [
+        "what"
+      ],
+      "options": [
+        "what",
+        "which",
+        "that",
+        "where"
+      ],
+      "tip": "No início da frase significando 'o que' (sem antecedente), usa-se 'what'.",
+      "wrong_feedback": {
+        "which": "'Which' não inicia oração nominal sem antecedente para significar 'o que'.",
+        "that": "Como relativo sem antecedente para 'o que', exige-se 'what'.",
+        "where": "'Where' indica lugar."
+      }
+    },
+    {
+      "id": 181,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The podcast was insightful. You told me about it.",
+      "sentence": "The podcast ___ you told me about was insightful.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "where",
+        "whose",
+        "(nenhum)"
+      ],
+      "tip": "Preposição ('about') no final + sujeito ('you') = permite omissão.",
+      "wrong_feedback": {
+        "who": "'Who' é exclusivo para pessoas.",
+        "where": "'Podcast' é mídia/coisa, não lugar.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 182,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "The bus broke down on the highway. That made us miss the flight.",
+      "sentence": "The bus broke down on the highway, ___ made us miss the flight.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "which",
+        "that",
+        "what",
+        "where"
+      ],
+      "tip": "Retoma toda a situação anterior após vírgula = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgulas.",
+        "what": "'What' não retoma a oração inteira anterior.",
+        "where": "Refere-se ao acontecimento ('which'), não ao local."
+      }
+    },
+    {
+      "id": 183,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The photos came out blurry. He took them at night.",
+      "sentence": "The photos ___ he took at night came out blurry.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('them') + sujeito ('he'): o pronome relativo é opcional.",
+      "wrong_feedback": {
+        "who": "'Who' se refere apenas a pessoas.",
+        "whose": "'Whose' indica posse.",
+        "where": "'Photos' são objetos, não lugares."
+      }
+    },
+    {
+      "id": 184,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "object",
+      "source_sentences": "She always gets the things. She works hard for them.",
+      "sentence": "She always gets ___ she works hard for.",
+      "accepted": [
+        "what"
+      ],
+      "options": [
+        "what",
+        "which",
+        "that",
+        "whose"
+      ],
+      "tip": "Sem substantivo antes da lacuna, 'what' significa 'aquilo que / o que'.",
+      "wrong_feedback": {
+        "which": "Falta um substantivo antecedente antes de 'which'.",
+        "that": "Sem antecedente nominal, usa-se 'what'.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 185,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The neighbor helped us move. You met him in the elevator.",
+      "sentence": "The neighbor ___ you met in the elevator helped us move.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "which",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('him') + novo sujeito ('you') = permite omissão.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('neighbor').",
+        "whose": "'Whose' exige um substantivo possuído logo depois.",
+        "where": "'Neighbor' é pessoa, não lugar."
+      }
+    },
+    {
+      "id": 186,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "He donated half of his prize. That inspired the whole community.",
+      "sentence": "He donated half of his prize, ___ inspired the whole community.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "tip": "Retoma o ato da doação inteiro após vírgula = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' nunca é usado após vírgulas.",
+        "what": "'What' não retoma orações inteiras após vírgula.",
+        "who": "Refere-se à ação inteira ('which'), não a uma pessoa."
+      }
+    },
+    {
+      "id": 187,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "subject",
+      "source_sentences": "Any person arrives late. That person will miss the introduction.",
+      "sentence": "___ arrives late will miss the introduction.",
+      "accepted": [
+        "whoever"
+      ],
+      "options": [
+        "whoever",
+        "whomever",
+        "which",
+        "whose"
+      ],
+      "tip": "'Whoever' ('quem quer que') atua como sujeito de 'arrives' sem antecedente.",
+      "wrong_feedback": {
+        "whomever": "Como é o sujeito do verbo 'arrives', usa-se 'whoever', não 'whomever'.",
+        "which": "'Which' não se refere a pessoas.",
+        "whose": "'Whose' exige um substantivo logo depois."
+      }
+    },
+    {
+      "id": 188,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The recipe was easy to follow. You shared it with me.",
+      "sentence": "The recipe ___ you shared with me was easy to follow.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('it') + sujeito ('you'): o pronome relativo pode ser omitido.",
+      "wrong_feedback": {
+        "who": "'Who' é exclusivo para pessoas.",
+        "whose": "'Whose' indica posse.",
+        "where": "'Recipe' é uma receita/coisa, não um lugar."
+      }
+    },
+    {
+      "id": 189,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The chair isn't sturdy. You are standing on it.",
+      "sentence": "The chair ___ you are standing on isn't sturdy.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "where",
+        "who",
+        "whose",
+        "(nenhum)"
+      ],
+      "tip": "Preposição ('on') no final + sujeito ('you') = permite omissão (e bloqueia 'where').",
+      "wrong_feedback": {
+        "where": "Como 'on' já está no final da frase, 'where' seria redundante.",
+        "who": "'Who' se refere apenas a pessoas.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 190,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "object",
+      "source_sentences": "I agree with the things. You just proposed them.",
+      "sentence": "I agree with ___ you just proposed.",
+      "accepted": [
+        "what"
+      ],
+      "options": [
+        "what",
+        "which",
+        "that",
+        "who"
+      ],
+      "tip": "Após preposição ('with') sem antecedente nominal, usa-se 'what' ('o que').",
+      "wrong_feedback": {
+        "which": "Não há substantivo antes da lacuna para 'which' retomar.",
+        "that": "'That' não pode vir após preposição nem significa 'o que' sem antecedente.",
+        "who": "Refere-se à proposta ('o que'), não a uma pessoa."
+      }
+    },
+    {
+      "id": 191,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "They finished the project ahead of schedule. That saved the budget.",
+      "sentence": "They finished the project ahead of schedule, ___ saved the budget.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "which",
+        "that",
+        "what",
+        "when"
+      ],
+      "tip": "Retoma toda a oração anterior após vírgula = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgulas.",
+        "what": "'What' não retoma a oração inteira anterior.",
+        "when": "O sujeito de 'saved' é o fato de terminarem antes ('which'), não tempo."
+      }
+    },
+    {
+      "id": 192,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The movie was a classic. My father recommended it.",
+      "sentence": "The movie ___ my father recommended was a classic.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('it') + sujeito ('my father'): o pronome relativo é opcional.",
+      "wrong_feedback": {
+        "who": "'Who' é restrito a pessoas.",
+        "whose": "'Whose' indica posse.",
+        "where": "'Movie' é uma obra/coisa, não um lugar."
+      }
+    },
+    {
+      "id": 193,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The singer has an incredible voice. We saw her live last year.",
+      "sentence": "The singer ___ we saw live last year has an incredible voice.",
+      "accepted": [
+        "who",
+        "whom",
+        "that",
+        ""
+      ],
+      "options": [
+        "which",
+        "whose",
+        "where",
+        "(nenhum)"
+      ],
+      "tip": "Objeto ('her') seguido do sujeito ('we') = permite omissão.",
+      "wrong_feedback": {
+        "which": "'Which' não é usado para pessoas ('singer').",
+        "whose": "'Whose' exige um substantivo possuído depois.",
+        "where": "'Singer' é pessoa, não lugar."
+      }
+    },
+    {
+      "id": 194,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "object",
+      "source_sentences": "Nobody believed the thing. He claimed to have seen it.",
+      "sentence": "Nobody believed ___ he claimed to have seen.",
+      "accepted": [
+        "what"
+      ],
+      "options": [
+        "what",
+        "which",
+        "that",
+        "where"
+      ],
+      "tip": "Sem substantivo antes da lacuna, 'what' assume o sentido de 'o que'.",
+      "wrong_feedback": {
+        "which": "Não há antecedente nominal antes da lacuna para 'which'.",
+        "that": "Sem antecedente explícito, 'o que' em inglês é 'what'.",
+        "where": "'Where' indica lugar."
+      }
+    },
+    {
+      "id": 195,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "The power went out during the storm. That forced us to light candles.",
+      "sentence": "The power went out during the storm, ___ forced us to light candles.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "that",
+        "which",
+        "what",
+        "why"
+      ],
+      "tip": "Retoma o evento inteiro anterior após vírgula = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgulas.",
+        "what": "'What' não retoma orações inteiras após vírgula.",
+        "why": "'Why' não atua como sujeito do verbo 'forced' após vírgula."
+      }
+    },
+    {
+      "id": 196,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "prepositional_object",
+      "source_sentences": "The topic is fascinating. She wrote her thesis on it.",
+      "sentence": "The topic ___ she wrote her thesis on is fascinating.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "where",
+        "whose",
+        "(nenhum)"
+      ],
+      "tip": "Preposição ('on') no final + sujeito ('she') = permite omissão.",
+      "wrong_feedback": {
+        "who": "'Who' é exclusivo para pessoas.",
+        "where": "'Topic' é um assunto, não um lugar.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 197,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The keys were on the counter. I was looking for them.",
+      "sentence": "The keys ___ I was looking for were on the counter.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "who",
+        "where",
+        "whose",
+        "(nenhum)"
+      ],
+      "tip": "Preposição ('for') no final + sujeito ('I') = permite omissão.",
+      "wrong_feedback": {
+        "who": "'Who' se refere apenas a pessoas.",
+        "where": "'Keys' são objetos, não lugares.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 198,
+      "level": 4,
+      "clause_type": "nominal",
+      "grammar_role": "subject",
+      "source_sentences": "Any thing happens next. We will handle it together.",
+      "sentence": "___ happens next, we will handle it together.",
+      "accepted": [
+        "whatever"
+      ],
+      "options": [
+        "whatever",
+        "which",
+        "that",
+        "whose"
+      ],
+      "tip": "'Whatever' ('o que quer que') funciona como sujeito sem antecedente.",
+      "wrong_feedback": {
+        "which": "'Which' não inicia oração concessiva sem antecedente para 'o que quer que'.",
+        "that": "'That' não tem sentido de 'o que quer que'.",
+        "whose": "'Whose' exige um substantivo logo depois."
+      }
+    },
+    {
+      "id": 199,
+      "level": 4,
+      "clause_type": "defining",
+      "grammar_role": "object",
+      "source_sentences": "The restaurant was crowded. My friend suggested it.",
+      "sentence": "The restaurant ___ my friend suggested was crowded.",
+      "accepted": [
+        "which",
+        "that",
+        ""
+      ],
+      "options": [
+        "where",
+        "who",
+        "whose",
+        "(nenhum)"
+      ],
+      "tip": "Verbo transitivo ('suggested it', sem preposição de lugar) + sujeito ('my friend') = permite omissão.",
+      "wrong_feedback": {
+        "where": "Armadilha: meu amigo sugeriu *o* restaurante ('suggested it', objeto direto), não fizemos uma ação *nele*.",
+        "who": "'Who' não é usado para restaurantes.",
+        "whose": "'Whose' indica posse."
+      }
+    },
+    {
+      "id": 200,
+      "level": 4,
+      "clause_type": "non-defining",
+      "grammar_role": "sentential",
+      "source_sentences": "She solved the riddle in ten seconds. That left everyone speechless.",
+      "sentence": "She solved the riddle in ten seconds, ___ left everyone speechless.",
+      "accepted": [
+        "which"
+      ],
+      "options": [
+        "which",
+        "that",
+        "what",
+        "who"
+      ],
+      "tip": "Retoma toda a ação anterior após vírgula = 'which'.",
+      "wrong_feedback": {
+        "that": "'That' é proibido após vírgulas.",
+        "what": "'What' não retoma a oração inteira anterior.",
+        "who": "Refere-se ao feito inteiro ('which'), não a uma pessoa."
+      }
+    }
+  ]
+}
